@@ -1,390 +1,420 @@
 {
-  "datum": "2026-12-11",
-  "generalva": "2026-12-11T22:06+01:00",
+  "datum": "2026-12-12",
+  "generalva": "2026-12-12T20:53+01:00",
   "hazai": [
     {
-      "cim": "Sorra búcsúznak Gyürk Andrástól a politikusok és a közéleti szereplők",
-      "lead": "Egykori harcostársai, barátai és pályatársai is megrendülten emlékeznek a tragikus hirtelenséggel elhunyt politikusra.",
-      "forrasok": [
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "Sorra búcsúznak Gyürk Andrástól a politikusok és a közéleti szereplők",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/sorra-bucsuznak-gyurk-andrastol-a-politikusok-es-a-kozeleti-szereplok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Meghalt Gyürk András fideszes EP-képviselő",
-          "url": "https://hvg.hu/itthon/20261211_gyurk-andras-halal-europai-parlamenti-kepviselo"
-        },
-        {
-          "nev": "Index",
-          "cim": "„Ordítani tudnék” – sorra búcsúznak a politikusok Gyürk Andrástól",
-          "url": "https://index.hu/belfold/2026/12/11/gyurk-andras-reakcio-halalhir-deutsch-tamas-retvari-bence-gal-kinga-nacsa-lorinc-fodor-gabor-boka-janos-magyar-peter/"
-        }
-      ]
-    },
-    {
-      "cim": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
-      "lead": "Tragikus hirtelenséggel elhunyt Gyürk András, a Fidesz európai parlamenti képviselője - jelentette be Orbán Viktor Facebook-oldalán.",
+      "cim": "Megszólalt az \"ÁVH-figyelőről\" Orbán Viktor, nem sokat késett Magyar Péter válasza sem",
+      "lead": "Orbán Viktor, a Fidesz elnöke szerint \"a szabadságszerető magyarok üdvözölték\" az általa elindított, \"ÁVH-figyelőnek\" nevezett internetes oldalt, az ügyben indított ügyészségi nyomozásról pedig úgy vélekedett, hogy az nyilvánvalóan ellene irányul. A Fidesz vezetőjének szavaira Magyar Péter miniszterelnök is reagált…",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Elhunyt Gyürk András, a Fidesz európai parlamenti képviselője",
-          "url": "https://www.portfolio.hu/gazdasag/20261211/elhunyt-gyurk-andras-a-fidesz-europai-parlamenti-kepviseloje-883172"
+          "cim": "Megszólalt az \"ÁVH-figyelőről\" Orbán Viktor, nem sokat késett Magyar Péter válasza sem",
+          "url": "https://www.portfolio.hu/gazdasag/20261212/megszolalt-az-avh-figyelorol-orban-viktor-nem-sokat-kesett-magyar-peter-valasza-sem-883256"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Orbán Viktor üzent az ÁVH-figyelő miatt nyomozó ügyészségnek: Csak nevetni tudunk rajtatok",
+          "url": "https://hvg.hu/itthon/20261212_orban-viktor-fidesz-avh-figyelo-ugyeszseg-nyomozas"
         },
         {
           "nev": "Magyar Nemzet",
-          "cim": "Brüsszelből is búcsúznak az elhunyt magyar EP-képviselőtől",
-          "url": "https://magyarnemzet.hu/kulfold/2026/12/brusszelbol-is-bucsuznak-az-elhunyt-magyar-ep-kepviselotol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "cim": "Orbán Viktor: Csak nevetni tudunk rajtatok",
+          "url": "https://magyarnemzet.hu/belfold/2026/12/orban-viktor-csak-nevetni-tudunk-rajtatok?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
         },
         {
-          "nev": "Index",
-          "cim": "Meghalt Gyürk András, az Európai Parlament fideszes képviselője",
-          "url": "https://index.hu/belfold/2026/12/11/gyurk-andras-fidesz-europai-parlament-kepviselo-fidesz/"
+          "nev": "444",
+          "cim": "„Csak nevetni tudunk rajtatok, főügyész urak” – Orbán Viktor megszólalt az ÁVH-figyelő ügyében",
+          "url": "https://444.hu/2026/12/12/csak-nevetni-tudunk-rajtatok-fougyesz-urak-orban-viktor-megszolalt-az-avh-figyelo-ugyeben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Rogán Antal szerint Magyar Péteréket „valaki rendesen átverte” az Alkotmányvédelmi Hivatal jelentésével",
-      "lead": "A jelentés szerint egy miniszter volt felesége kapcsolatának ellenőrzése miatt vontak tanulmányozás alá egy lovasedzőt, akinél külföldi titkosszolgálati kötődést és pedofilgyanút is felvetettek. A rendőrség meggyanúsította a férfit fiatalkorú szexuális zaklatásával, Rogán Antal viszont nem gondolja, hogy a Tisza…",
+      "cim": "Forsthoffer Ágnes nekiment a Tisza-kormány légimentés-tervének",
+      "lead": "A balatonfüredi légimentő-bázis megtartását kezdeményezte Forsthoffer Ágnes, az Országgyűlés elnöke és a térség országgyűlési képviselője, miután felmerült annak Pápára költöztetése – közölte maga a politikus egy Facebook-bejegyzésben.",
       "forrasok": [
         {
+          "nev": "Portfolio",
+          "cim": "Forsthoffer Ágnes nekiment a Tisza-kormány légimentés-tervének",
+          "url": "https://www.portfolio.hu/gazdasag/20261212/forsthoffer-agnes-nekiment-a-tisza-kormany-legimentes-tervenek-883262"
+        },
+        {
           "nev": "HVG",
-          "cim": "Rogán Antal szerint Magyar Péteréket „valaki rendesen átverte” az Alkotmányvédelmi Hivatal jelentésével",
-          "url": "https://hvg.hu/itthon/20261211_rogan-antal-magyar-peter-alkotmanyvedelmi-hivatal-jelentes"
+          "cim": "Forsthoffer Ágnes ellenzi a kormány tervét a balatonfüredi légimentő bázis áthelyezéséről",
+          "url": "https://hvg.hu/itthon/20261212_forsthoffer-agnes-balatonfured-legimento-bazis-athelyezes"
         },
         {
           "nev": "444",
-          "cim": "Rogán Antal a 444-nek: Magyar Péteréket „valaki rendesen átverte” a jelentéssel, a lovasedzőt tényleg meggyanúsította a rendőrség fiatalkorú szexuális zaklatásával",
-          "url": "https://444.hu/2026/12/11/rogan-antal-a-444-nek-magyar-petereket-valaki-rendesen-atverte-a-jelentessel-a-lovasedzot-tenyleg-meggyanusitotta-a-rendorseg-fiatalkoru-szexualis-zaklatasaval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        },
-        {
-          "nev": "Index",
-          "cim": "Farkas Örs szerint valótlan állításokat és félreértelmezéseket tartalmaz a nemzetbiztonsági jelentés",
-          "url": "https://index.hu/belfold/2026/12/11/alkotmanyvedelmi-hivatal-farkas-ors-rogan-antal-megfigyeles-magyar-peter/"
+          "cim": "Forsthoffer Ágnes tárgyal az egészségügyi miniszterrel, hogy megmaradjon a balatonfüredi légimentő bázis",
+          "url": "https://444.hu/2026/12/12/forsthoffer-agnes-targyal-az-egeszsegugyi-miniszterrel-hogy-megmaradjon-a-balatonfuredi-legimento-bazis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Trump: Putyin beleegyezett az ünnepi tűzszünetbe",
-      "lead": "Trump reméli, az orosz és ukrán emberek békében ünnepelhetik majd a szilvesztert és az ortodox karácsonyt.",
+      "cim": "Hankó Balázs és Varga-Bajusz Veronika szabadlábra helyezéséért tüntettek",
+      "lead": "Hankó Balázs felesége felolvasta a volt miniszter levelét, amiben az áll, hogy 75 napja van őrizetben, de az eltelt idő kevesebb mint 1 százalékában hallgatták ki, és százoldalnyi vallomást tett, mégsem akarják a családjához hazaengedni.",
       "forrasok": [
         {
-          "nev": "HVG",
-          "cim": "Trump: Putyin beleegyezett az ünnepi tűzszünetbe",
-          "url": "https://hvg.hu/vilag/20261211_donald-trump-vlagyimir-putyin-oroszorszag-tuzszunet-orosz-ukran-haboru"
-        },
-        {
           "nev": "444",
-          "cim": "Putyin két ünnepi tűzszünetet is megígért Trumpnak",
-          "url": "https://444.hu/2026/12/11/putyin-ket-unnepi-tuzszunetet-is-megigert-trumpnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Hankó Balázs és Varga-Bajusz Veronika szabadlábra helyezéséért tüntettek",
+          "url": "https://444.hu/2026/12/12/hanko-balazs-es-varga-bajusz-veronika-szabadlabra-helyezeseert-tuntettek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         },
         {
           "nev": "Magyar Nemzet",
-          "cim": "Trump karácsonyi tűzszünetet jelentett be: szilveszterkor és az ortodox karácsonykor is béke lesz",
-          "url": "https://magyarnemzet.hu/kulfold/2026/12/trump-karacsonyi-tuzszunetet-jelentett-be-szilveszterkor-es-az-ortodox-karacsonykor-is-beke-lesz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "cim": "Kiskunhalason is tüntettek Varga-Bajusz Veronikáért + videó",
+          "url": "https://magyarnemzet.hu/belfold/2026/12/kiskunhalason-is-tuntettek-varga-bajusz-veronikaert-video?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        },
+        {
+          "nev": "Index",
+          "cim": "„Azonnal haza Varga-Bajusz Veronikát” – a kiskunhalasi börtön előtt demonstráltak a volt államtitkár szabadulásáért",
+          "url": "https://index.hu/belfold/2026/12/12/varga-bajusz-veronika-kiskunhalas-borton-demonstracio-szabadon-bocsatas/"
         }
       ]
     },
     {
-      "cim": "Januártól nyilvános pályázattal választanak vezetőket az állami és önkormányzati kulturális intézményekben",
-      "lead": "A kormány célja, hogy a fenntartótól és az intézmény földrajzi elhelyezkedésétől függetlenül minden érintett kulturális intézményben átlátható, szakmai szempontokon alapuló eljárás keretében válasszák ki a vezetőket.",
+      "cim": "Csodás magyar játék, óriási győzelem Románia ellen a női kézilabda Eb-n",
+      "lead": "A magyar női együttes elsöprő támadásokkkal és betonvédekezéssel intézte el a házigazdát, ezzel megnyílt az esély a hat közé jutásra.",
+      "forrasok": [
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "Csodás magyar játék, óriási győzelem Románia ellen a női kézilabda Eb-n",
+          "url": "https://magyarnemzet.hu/sport/2026/12/noi-kezilabda-eb-magyarorszag-romania-kozepdonto-2?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Nagyot nyert a románok ellen a kéziválogatott",
+          "url": "https://hvg.hu/sport/20261212_magyar-noi-kezilabda-valogatott-europa-bajnoksag-romania-gyozelem"
+        },
+        {
+          "nev": "Index",
+          "cim": "A címvédő ETO domináns játékkal nyert otthonában, a Paks tíz emberrel küzdötte ki a győzelmet a Szpari ellen",
+          "url": "https://index.hu/sport/futball/2026/12/12/gyori-eto-kisvarda-paks-nyiregyhaza-nb-i/"
+        }
+      ]
+    },
+    {
+      "cim": "Kétszer akart megbukni a belga kormány feje, másodjára végre hagyták neki",
+      "lead": "Benyújtotta lemondását Bart De Wever belga miniszterelnök, miután az ötpárti kormánykoalíció hónapok óta tartó tárgyalások után sem tudott megállapodni a 2027-es költségvetésről. Fülöp király ezúttal elfogadta a kormányfő távozását, a kabinet pedig ügyvezetőként folytatja munkáját – közölte szombaton a belga királyi…",
+      "forrasok": [
+        {
+          "nev": "Portfolio",
+          "cim": "Kétszer akart megbukni a belga kormány feje, másodjára végre hagyták neki",
+          "url": "https://www.portfolio.hu/global/20261212/ketszer-akart-megbukni-a-belga-kormany-feje-masodjara-vegre-hagytak-neki-883240"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Megbukott a belga kormány",
+          "url": "https://hvg.hu/vilag/20261212_belgium-kormany-lemondas"
+        },
+        {
+          "nev": "Index",
+          "cim": "Nem tudtak megállapodni a költségvetésről, megbukott a belga szövetségi kormány",
+          "url": "https://index.hu/kulfold/2026/12/12/belgium-szovetsegi-kormany-bukas-miniszterelnok-lemondas-koltsegvetes/"
+        }
+      ]
+    },
+    {
+      "cim": "A magyar válogatott kapitánya elárulta, mivel törték meg a románokat",
+      "lead": "Kuczora Csenge örült, hogy a magyar szurkolók hangja elnyomta a hazai drukkerekét.",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "A magyar válogatott kapitánya elárulta, mivel törték meg a románokat",
+          "url": "https://index.hu/sport/kezilabda/2026/12/12/noi-kezi-eb-kozepdonto-masoidik-fordulo-magyarorszag-romania-gyozelem-kuczora-golovin-klujber-marton/"
+        },
+        {
+          "nev": "444",
+          "cim": "Magyarország simán megverte Romániát a női kézilabda Eb-n",
+          "url": "https://444.hu/2026/12/12/magyarorszag-siman-megverte-romaniat-a-noi-kezilabda-eb-n?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Már 11 halottja van a szerbiai hadiipari üzemben történt robbanásnak, a hatóságok a szabotázs lehetőségét is vizsgálják",
+      "lead": "Elrendelték a szerb hatóságok a belgrádi előváros, Barics teljes lakosságának az evakuálását, miután a körzetben több robbanás történt a helyi hadiipari gyárban. Az eddigi információk szerint 11 ember meghalt, a sérültek száma meghaladja az 1600-at.",
       "forrasok": [
         {
           "nev": "HVG",
-          "cim": "Januártól nyilvános pályázattal választanak vezetőket az állami és önkormányzati kulturális intézményekben",
-          "url": "https://hvg.hu/kultura/20261211_allami-onkormanyzati-kulturalis-intezmenyek-nyilvanos-vezetoi-palyazat"
+          "cim": "Már 11 halottja van a szerbiai hadiipari üzemben történt robbanásnak, a hatóságok a szabotázs lehetőségét is vizsgálják",
+          "url": "https://hvg.hu/360/20261212_11-halott-1600-sebesult-a-szerb-hatosagok-a-szabotazs-lehetosegevel-is-szamolnak-a-hadiipari-uzemben-tortentek-miatt"
         },
         {
           "nev": "444",
-          "cim": "A TKKM ígéri, hogy jövőre már nyilvános pályázaton választják ki a kulturális intézmények vezetőit, de a színházakat kihagyták a felsorolásból",
-          "url": "https://444.hu/2026/12/11/a-tkkm-igeri-hogy-jovore-mar-nyilvanos-palyazaton-valasztjak-ki-a-kulturalis-intezmenyek-vezetoit-de-a-szinhazakat-kihagytak-a-felsorolasbol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Több mint 700 sérültje van a szerbiai hadiipari gyárban történt robbanásoknak",
+          "url": "https://444.hu/2026/12/12/tobb-mint-700-serultje-van-a-szerbiai-hadiipari-gyarban-tortent-robbanasoknak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Szűrt ivóvizet hív vissza a Nébih",
-      "lead": "Idegen anyag esetleges jelenléte miatt visszahívják a 04.03.2027 ÓÓ:PP 1234 tételszámú, a 18,9 literes kiszerelésű Culligan szűrt ivóvizet. A hatóság arra kéri a vásárlókat, hogy ne fogyasszák el az érintett terméket - írja a Nemzeti Élelmiszerlánc-biztonsági Hivatal .",
+      "cim": "Németország-szerte tüntettek az AfD szász-anhalti hatalomra kerülése miatt",
+      "lead": "A megmozdulások szervezésében egyházak, civil szervezetek és menekülteket segítő csoportok is részt vettek.",
       "forrasok": [
         {
-          "nev": "Portfolio",
-          "cim": "Szűrt ivóvizet hív vissza a Nébih",
-          "url": "https://www.portfolio.hu/gazdasag/20261211/szurt-ivovizet-hiv-vissza-a-nebih-883160"
-        },
-        {
-          "nev": "Index",
-          "cim": "Szűrt vizet hívott vissza a Nébih, idegen anyag lehet benne",
-          "url": "https://index.hu/belfold/2026/12/11/termekvisszahivas-nebih-szurt-viz-anyag/"
-        }
-      ]
-    },
-    {
-      "cim": "Balog egykori államtitkárát és a bicskei pedofilügy elítéltjét is meghallgatja a kegyelmi botrány vizsgálóbizottsága",
-      "lead": "A volt szociális államtitkárt egy zárt ülésen meghallgatott bicskei dolgozó tíz évvel ezelőtti kétségbeesett levele miatt idézik be.",
-      "forrasok": [
-        {
-          "nev": "444",
-          "cim": "Balog egykori államtitkárát és a bicskei pedofilügy elítéltjét is meghallgatja a kegyelmi botrány vizsgálóbizottsága",
-          "url": "https://444.hu/2026/12/11/balog-egykori-allamtitkarat-es-a-bicskei-pedofilugy-eliteltjet-is-meghallgatja-a-kegyelmi-botrany-vizsgalobizottsaga?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "nev": "HVG",
+          "cim": "Németország-szerte tüntettek az AfD szász-anhalti hatalomra kerülése miatt",
+          "url": "https://hvg.hu/vilag/20261212_nemetorszag-afd-szasz-anhalt-tuntetes"
         },
         {
           "nev": "Index",
-          "cim": "Újabb megrázó részleteket tártak fel a kegyelmi ügyben, beidézik Balog Zoltán egykori államtitkárát",
-          "url": "https://index.hu/belfold/2026/12/11/kegyelmi-ugy-reszletek-feltaras-bizottsag-ules-bicske/"
+          "cim": "Negyven német városban robbantak ki tüntetések az AfD szász-anhalti hatalomra kerülése miatt",
+          "url": "https://index.hu/kulfold/2026/12/12/nemetorszag-szasz-anhalt-afd-tuntetes/"
         }
       ]
     },
     {
-      "cim": "Rossz napja volt a magyar tőzsdének, Amerika felemás képet mutatott",
-      "lead": "Az amerikai és ázsiai eladási hullám után jelentős eséssel indult a pénteki kereskedés Európában, délutánra mérséklődtek a veszteségek. A magyar piacot az OTP és a Mol gyengülése húzza lejjebb, Amerikában pedig a tegnapi zuhanást követően óvatos emelkedéssel próbálkozik a Nasdaq. A befektetői hangulatot az…",
-      "forrasok": [
-        {
-          "nev": "Portfolio",
-          "cim": "Rossz napja volt a magyar tőzsdének, Amerika felemás képet mutatott",
-          "url": "https://www.portfolio.hu/uzlet/20261211/rossz-napja-volt-a-magyar-tozsdenek-amerika-felemas-kepet-mutatott-882964"
-        }
-      ]
-    },
-    {
-      "cim": "Terrortámadás rázta meg Kijevet: merényletben meghalt több ukrán katonatiszt, az SZBU Moszkvára mutat - Híreink az orosz-ukrán háborúról pénteken",
-      "lead": "Négy ember meghalt, egy pedig megsérült, amikor péntek reggel felrobbant egy autó Kijev központjában. A BBC szerint a robbantás célpontja Szerhij Szircsenko dandártábornok, az Északi Műveleti Parancsnokság parancsnokhelyettese volt, aki életét vesztette. A halottak között két további katonatiszt is volt a Kyiv…",
-      "forrasok": [
-        {
-          "nev": "Portfolio",
-          "cim": "Terrortámadás rázta meg Kijevet: merényletben meghalt több ukrán katonatiszt, az SZBU Moszkvára mutat - Híreink az orosz-ukrán háborúról pénteken",
-          "url": "https://www.portfolio.hu/global/20261211/terrortamadas-razta-meg-kijevet-merenyletben-meghalt-tobb-ukran-katonatiszt-az-szbu-moszkvara-mutat-hireink-az-orosz-ukran-haborurol-penteken-882946"
-        }
-      ]
-    },
-    {
-      "cim": "Erősödött a forint",
-      "lead": "Kismértékben erősödött a forint péntek délelőtt a vezető devizákkal szemben, délután azonban érdemben nem változott a kurzus.",
-      "forrasok": [
-        {
-          "nev": "Portfolio",
-          "cim": "Erősödött a forint",
-          "url": "https://www.portfolio.hu/deviza/20261211/erosodott-a-forint-882972"
-        }
-      ]
-    },
-    {
-      "cim": "Ötvenkettővel elnézte a brit kormányfő korábbi hivatala, hányszor találkozott Burnham a Manchester City vezetőivel",
-      "lead": "Kettő helyett ötvennégy.",
+      "cim": "MrBeast közel 2 millió euróért kibérelte a Colosseumot",
+      "lead": "A római önkormányzat nem örült annak, hogy a youtuber az amfiteátrumban forgatott.",
       "forrasok": [
         {
           "nev": "444",
-          "cim": "Ötvenkettővel elnézte a brit kormányfő korábbi hivatala, hányszor találkozott Burnham a Manchester City vezetőivel",
-          "url": "https://444.hu/2026/12/11/otvenkettovel-elnezte-a-brit-kormanyfo-korabbi-hivatala-hanyszor-talalkozott-burnham-a-manchester-city-vezetoivel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "MrBeast közel 2 millió euróért kibérelte a Colosseumot",
+          "url": "https://444.hu/2026/12/12/mrbeast-kozel-2-millio-euroert-kiberelte-a-colosseumot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "Index",
+          "cim": "MrBeast kibérelte a Colosseumot, kiakadt a római városvezetés",
+          "url": "https://index.hu/fomo/2026/12/12/mrbeast-colosseum-ehezok-viadala-gameshow/"
         }
       ]
     },
     {
-      "cim": "Lánczi Tamás az AH jelentéséről: Sajtpapír, tény egy sincs benne, legalábbis én nem olvastam",
-      "lead": "A Szuverenitásvédelmi Hivatal korábbi elnöke ugyanakkor megvédte a Fidesz erősen törvénysértőnek tűnő listáját. Márpedig ha valaki, ő a listázás nagy szakértője.",
+      "cim": "Gyürk András nagy fájdalommal járó krónikus betegséggel küzdött",
+      "lead": "A Fidesz európai parlamenti képviselője 54 évesen hunyt el.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Gyürk András nagy fájdalommal járó krónikus betegséggel küzdött",
+          "url": "https://hvg.hu/itthon/20261212_gyurk-andras-kronikus-betegseg-depresszio"
+        },
+        {
+          "nev": "444",
+          "cim": "Gyürk András évek óta nagy fájdalommal járó krónikus betegséggel és egyre elhatalmasodó depresszióval küzdött",
+          "url": "https://444.hu/2026/12/12/gyurk-andras-evek-ota-nagy-fajdalommal-jaro-kronikus-betegseggel-es-egyre-elhatalmasodo-depresszioval-kuzdott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Magyar Péter: A hatvanpusztai Néró láthatóan teljesen meghibbant",
+      "lead": "A kormányfő arra reagált, hogy Orbán Viktor az ügyészeket kinevetve védi az ÁVH-figyelő néven elhíresült, listázó weboldalt.",
       "forrasok": [
         {
           "nev": "444",
-          "cim": "Lánczi Tamás az AH jelentéséről: Sajtpapír, tény egy sincs benne, legalábbis én nem olvastam",
-          "url": "https://444.hu/2026/12/11/lanczi-tamas-az-ah-jelenteserol-sajtpapir-teny-egy-sincs-benne-legalabbis-en-nem-olvastam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Magyar Péter: A hatvanpusztai Néró láthatóan teljesen meghibbant",
+          "url": "https://444.hu/2026/12/12/magyar-peter-a-hatvanpusztai-nero-lathatoan-teljesen-meghibbant?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "Index",
+          "cim": "Magyar Péter: A hatvanpusztai Néró láthatóan teljesen meghibbant",
+          "url": "https://index.hu/belfold/2026/12/12/magyar-peter-orban-viktor-avh-figyelo-listazas-nvvh/"
+        }
+      ]
+    },
+    {
+      "cim": "Gyürk András testvére megszólalt a politikus tragédiájáról",
+      "lead": "„Kérünk benneteket, hogy amikor Andrást említitek, legyetek tekintettel a gyászoló család érzéseire.”",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "Gyürk András testvére megszólalt a politikus tragédiájáról",
+          "url": "https://index.hu/belfold/2026/12/12/gyurk-andras-betegseg-depresszio-gyurk-dorottya/"
+        },
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "Megszólalt Gyürk András testvére a családi tragédiáról",
+          "url": "https://magyarnemzet.hu/belfold/2026/12/megszolalt-gyurk-andras-testvere-a-csaladi-tragediarol?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-      "lead": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government Gadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’s international standing, after four years of far-right rule. On Thursday the…",
+      "cim": "Huge blast at Serbian explosives factory kills at least 11 people",
+      "lead": "More than 1,600 injured after explosion rips through homes in industrial area near Belgrade A powerful blast at a Serbian explosives factory has killed at least 11 people and injured more than 1,600, ripping through homes in an industrial area near Belgrade. The explosion occurred at about 3am local time at the Prva…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-          "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
-        },
-        {
-          "nev": "BBC",
-          "cim": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
-          "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+          "cim": "Huge blast at Serbian explosives factory kills at least 11 people",
+          "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
         },
         {
           "nev": "New York Times",
-          "cim": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
-          "url": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+          "cim": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+      "lead": "Bart De Wever’s five-party coalition was unable to reach a deal on austerity savings The Belgian prime minister, Bart De Wever, has resigned and expressed “profound” disappointment after his five-party coalition government failed to agree a cost-cutting budget after months of negotiations. Despite earlier setting an…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Belgium's prime minister resigns after failed budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+      "lead": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly after his mother and father were killed by an Israeli airstrike on their home overnight. Staff performed…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "Gaza baby saved by C-section after Israeli airstrike kills mother",
+          "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "Can Gadi Eisenkot deliver political change in Israel?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
+          "cim": "Gaza doctors deliver baby after Israeli strike kills pregnant mother",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-      "lead": "Zoo says one-year-old macaque died next to his beloved orangutan plushie after falling ill this week A young macaque whose friendship with a cuddly toy stole the hearts of animal lovers around the world has died, according to the zoo in Japan where he lived. Punch, a one-year-old Japanese macaque, died on Friday at a…",
+      "cim": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+      "lead": "Police said attack would have been far deadlier if not for the response of guards, who confronted and killed gunman At least 150 men, women and children were inside a Milwaukee mosque that was targeted by a 19-year-old man who shot and killed a person and wounded a second before himself being shot dead. Police said…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
-          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Punch the Monkey, Who Went Viral With His Stuffed Orangutan, Dies From Parasitic Infection",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html"
-        },
-        {
-          "nev": "BBC",
-          "cim": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
-          "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo?at_medium=RSS&at_campaign=rss"
+          "cim": "Details emerge of deadly Milwaukee mosque shooting – and heroic response of security guards",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-dawa-mosque-shooting"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "Punch the monkey dies in Japanese zoo",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/punch-the-monkey-dies-in-japanese-zoo?traffic_source=rss"
+          "cim": "Who should be responsible for ISIL-linked detainees?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
-      "lead": "Prime Minister Narendra Modi aims to try to calm India’s sometimes turbulent relationships with two big Western allies.",
+      "cim": "Senate passes funding bill to avert US government shutdown",
+      "lead": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
       "forrasok": [
         {
-          "nev": "New York Times",
-          "cim": "India’s Prime Minister Visits Canada and, Soon, the U.S.",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html"
+          "nev": "BBC",
+          "cim": "Senate passes funding bill to avert US government shutdown",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "Why India’s Modi visit to Canada is dividing the diaspora",
-          "url": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss"
+          "cim": "Trump signs spending bill, averting last-minute government shutdown",
+          "url": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-      "lead": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in an active conflict” and that fighting modern threats “is a shared responsibility”. “We are being tested…",
+      "cim": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+      "lead": "The deadly blasts at an explosives plant near Belgrade have shaken Serbia's defense industry, the largest in the Western Balkans. How important is the sector at home and abroad?",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+          "url": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "Serbia’s Arms Industry Sold to Ukraine For Years, Audit Shows",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
+        }
+      ]
+    },
+    {
+      "cim": "Catalan separatist leader returns to Spain after nine years in exile",
+      "lead": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after nine years in exile and reiterated his call for an independent Catalonia. Puigdemont had been given…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
-          "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-          "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html"
-        }
-      ]
-    },
-    {
-      "cim": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "lead": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "forrasok": [
-        {
-          "nev": "BBC",
-          "cim": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-          "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
-        }
-      ]
-    },
-    {
-      "cim": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-      "lead": "Friedrich Merz’s party seek to exclude Mike Mohring after Ulrich Siegmund appointed him state secretary Germany’s Christian Democrats have moved to expel a once-respected MP and regional leader after he took up a position in the new government of the far-right populist Ulrich Siegmund. The federal executive committee…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Germany’s Christian Democrats vote to expel member for taking role under AfD state leader",
-          "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Who Are the Leaders of Germany’s 1st Far-Right State Government Since 1945?",
-          "url": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html"
-        }
-      ]
-    },
-    {
-      "cim": "What to know about the new US ban on popular hemp products",
-      "lead": "Gummies, drinks and vapes will be taken off shelves across the country as a new hemp ban comes into effect.",
-      "forrasok": [
-        {
-          "nev": "BBC",
-          "cim": "What to know about the new US ban on popular hemp products",
-          "url": "https://www.bbc.co.uk/news/articles/cm0qjyljzvx3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "What to Know About the U.S. Blockade of Cuba",
-          "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html"
-        }
-      ]
-    },
-    {
-      "cim": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-      "lead": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve Good morning. The Netanyahu era is over – for now, at least. Last night, after weeks of negotiations, members of the Knesset voted in a new Israeli…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
-          "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+          "cim": "Catalan separatist leader returns to Spain after nine years in exile",
+          "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
         },
         {
           "nev": "BBC",
-          "cim": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+          "cim": "Ex-Catalan president renews independence call after returning to Spain from exile",
+          "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-      "lead": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
+      "cim": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+      "lead": "Indian Prime Minister Narendra Modi's visit to Canada signals an effort to reset ties between the two governments. But tensions remain after the 2023 killing of a Sikh separatist sparked security concerns in Canada.",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "nev": "BBC",
+          "cim": "How Canada's Carney and India's Modi are mending ruptured ties",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+      "lead": "The Kremlin and President Trump also announced a temporary holiday cease-fire in Ukraine and details of a large prisoner swap. Ukraine’s president, Volodymyr Zelensky, said he supports the pause in fighting.",
+      "forrasok": [
+        {
+          "nev": "New York Times",
+          "cim": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+          "url": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+      "lead": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
       "forrasok": [
         {
           "nev": "BBC",
-          "cim": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-          "url": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Thomas Markle Sr. Pleads Not Guilty in Child Sex Abuse Material Case",
-          "url": "https://www.nytimes.com/2026/12/10/us/meghan-markle-father-child-sexual-abuse-hearing.html"
+          "cim": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-      "lead": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his eight years as mayor of the region, newly released documents reveal. Two of the engagements published were with Khaldoon…",
+      "cim": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+      "lead": "Ms. Caterham was the first British person to reach 117 years old. She was the last person to have lived under King Edward VII, the eldest son of Queen Victoria.",
       "forrasok": [
         {
-          "nev": "The Guardian",
-          "cim": "Andy Burnham had 54 meetings with Manchester City officials, records show",
-          "url": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show"
+          "nev": "New York Times",
+          "cim": "Ethel Caterham, World’s Oldest Person, Dies at 117",
+          "url": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html"
         }
       ]
     },
     {
-      "cim": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-      "lead": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+      "cim": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+      "lead": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
       "forrasok": [
         {
           "nev": "Al Jazeera",
-          "cim": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-          "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Police responding to shooting at Milwaukee Islamic centre in US",
-      "lead": "This is a breaking news story.",
-      "forrasok": [
-        {
-          "nev": "Al Jazeera",
-          "cim": "Police responding to shooting at Milwaukee Islamic centre in US",
-          "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+          "cim": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+          "url": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss"
         }
       ]
     }
