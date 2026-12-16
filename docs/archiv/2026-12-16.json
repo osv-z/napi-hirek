@@ -1,385 +1,370 @@
 {
   "datum": "2026-12-16",
-  "generalva": "2026-12-16T01:34+01:00",
+  "generalva": "2026-12-16T16:30+01:00",
   "hazai": [
     {
-      "cim": "Elképesztő kézilabdasiker: elődöntőbe jutott a magyar válogatott",
-      "lead": "Dánia legyőzte Montenegrót, ezzel eldőlt, hogy Vlagyimir Golovin csapata pénteken a legjobb négy között folytathatja az Eb-t.",
+      "cim": "Ismét, de ígérete szerint csak ideiglenesen hosszabbítja meg a tömeges bevándorlás okozta válsághelyzetet a kormány",
+      "lead": "Nem az Orbán-kormány, hanem a Tisza. Magyar Péter azt ígéri, a következő hetekben beterjesztik a törvényt, amely szerinte megoldást kínál az egymillió eurós bírságra is.",
       "forrasok": [
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "Elképesztő kézilabdasiker: elődöntőbe jutott a magyar válogatott",
-          "url": "https://magyarnemzet.hu/sport/2026/12/dania-montenegro-noi-kezilabda-eb-magyarorszag?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
         {
           "nev": "HVG",
-          "cim": "Kézilabda-Eb: már biztosan elődöntős a magyar válogatott",
-          "url": "https://hvg.hu/sport/20261215_kezilabda-eb-magyar-valogatott-elodonto"
+          "cim": "Ismét, de ígérete szerint csak ideiglenesen hosszabbítja meg a tömeges bevándorlás okozta válsághelyzetet a kormány",
+          "url": "https://hvg.hu/itthon/20261216_tomeges-bevandorlas-valsaghelyzet-meghosszabbitas-magyar-peter-tisza-part"
         },
         {
-          "nev": "Index",
-          "cim": "Nagyon mélyről indultunk, de csodát alkottunk – a magyar válogatott már az Eb-dobogót célozza",
-          "url": "https://index.hu/sport/kezilabda/2026/12/15/noi-kezi-eb-kozepdconto-negyedik-fordulo-magyarorszag-norvegia-ertekelesek/"
-        }
-      ]
-    },
-    {
-      "cim": "A háború legnagyobb fogolycseréjét bonyolítják le, de komoly küzdelem vár a rabokra",
-      "lead": "Ez az egyetlen kézzelfogható eredménye az ukrajnai konfliktusnak.",
-      "forrasok": [
-        {
-          "nev": "Index",
-          "cim": "A háború legnagyobb fogolycseréjét bonyolítják le, de komoly küzdelem vár a rabokra",
-          "url": "https://index.hu/kulfold/2026/12/15/oroszorszag-ukrajna-fogolycsere-egyesult-allamok-belarusz/"
-        },
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "A háború eddigi legnagyobb fogolycseréje zajlik Oroszország és Ukrajna között, több mint háromezer hadifogoly térhet haza",
-          "url": "https://magyarnemzet.hu/kulfold/2026/12/fogolycsereje-oroszorszag-ukrajna?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "nev": "Telex",
+          "cim": "A Tisza-kormány meghosszabbítja a tömeges bevándorlás okozta válsághelyzetet",
+          "url": "https://telex.hu/belfold/2026/12/16/a-tisza-kormany-meghosszabbitja-a-tomeges-bevandorlas-okozta-valsaghelyzetet"
         },
         {
           "nev": "444",
-          "cim": "Oroszország és Ukrajna megkezdte a háború eddigi legnagyobb fogolycseréjét",
-          "url": "https://444.hu/2026/12/15/oroszorszag-es-ukrajna-megkezdte-a-haboru-eddigi-legnagyobb-fogolycserejet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Magyar Péterék meghosszabbítják a tömeges bevándorlás okozta válsághelyzetet",
+          "url": "https://444.hu/2026/12/16/magyar-peterek-meghosszabbitjak-a-tomeges-bevandorlas-okozta-valsaghelyzetet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Marad az alapkamat - Szépített a forint",
-      "lead": "Megszületett az év utolsó hazai kamatdöntése kedden, az MNB Monetáris Tanácsa változatlanul 5,5 százalékon hagyta az alapkamatot. A kamatdöntés után tovább gyengült a forint délután, az euró árfolyama a 369-es szintet is meghaladta. Ehhez képest megnyugvás következett az esti órákban, amikor az euró árfolyama a…",
+      "cim": "A román légierő vadászgépekkel lőtt ki egy léggömböt",
+      "lead": "A hőlégballonok hírszerzési és katonai potenciállal is bírnak, de a romániai sajtó értetlenségét fejezte ki, hogy miért kellett az F–16-osoknak egy 100 ezer dolláros rakétát kilőni egy olyan – vélhetően meteorológiai – léggömbre, amely a védelmi miniszter szerint senkit sem veszélyeztetett.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "A román légierő vadászgépekkel lőtt ki egy léggömböt",
+          "url": "https://hvg.hu/vilag/20261216_a-roman-legiero-vadaszgepekkel-lott-ki-egy-leggombot"
+        },
+        {
+          "nev": "Telex",
+          "cim": "Repülő tárgyat lőtt le a román légierő",
+          "url": "https://telex.hu/kulfold/2026/12/16/repulo-targyat-lott-le-a-roman-legiero"
+        },
+        {
+          "nev": "Index",
+          "cim": "Léggömbök hatoltak be Románia légterébe Ukrajna felől, az egyiket vadászgéppel lőtték le",
+          "url": "https://index.hu/kulfold/2026/12/16/romania-legiero-ukrajna-leggomb-leloves-vadaszgep-nato/"
+        }
+      ]
+    },
+    {
+      "cim": "Schadl György: együttműködtem a politikával, időnként elvtelenül",
+      "lead": "Schadl György elismerte, hogy korábban együttműködött a politikával, saját megfogalmazása szerint időnként elvtelenül is. A végrehajtói kar egykori elnöke a parlamenti vizsgálóbizottság előtt a politikai alapú végrehajtói és közjegyzői kinevezések lehetőségéről is beszélt, valamint azt állította, hogy az ügyészség…",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Marad az alapkamat - Szépített a forint",
-          "url": "https://www.portfolio.hu/gazdasag/20261215/marad-az-alapkamat-szepitett-a-forint-883686"
+          "cim": "Schadl György: együttműködtem a politikával, időnként elvtelenül",
+          "url": "https://www.portfolio.hu/gazdasag/20261216/schadl-gyorgy-egyuttmukodtem-a-politikaval-idonkent-elvtelenul-884040"
         },
         {
-          "nev": "444",
-          "cim": "Maradt az alapkamat, és nem is változik februárig",
-          "url": "https://444.hu/2026/12/15/maradt-az-alapkamat-es-nem-is-valtozik-februarig?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "nev": "HVG",
+          "cim": "Egy hibát követtem el, hogy együttműködtem a politikával, időnként elvtelenül – mondta Schadl, akit le is férgeztek a meghallgatásán (élő)",
+          "url": "https://hvg.hu/itthon/20261216_schadl-gyorgy-volner-pal-parlament-vegrehajtas-vizsgalobizottsag-elo"
         }
       ]
     },
     {
-      "cim": "Visszafizeti a Waberer’s az MFB-től a választások előtt kapott 100 millió eurós hitelt",
-      "lead": "Az ügyben Kapitány István tett feljelentést még szeptemberben.",
-      "forrasok": [
-        {
-          "nev": "444",
-          "cim": "Visszafizeti a Waberer’s az MFB-től a választások előtt kapott 100 millió eurós hitelt",
-          "url": "https://444.hu/2026/12/15/visszafizeti-a-waberers-az-mfb-tol-a-valasztasok-elott-kapott-szazmillio-euros-hitelt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        },
-        {
-          "nev": "Index",
-          "cim": "„Érdekes fejlemény” – így reagált Kapitány István arra, hogy visszafizeti a 100 millió eurós kötvényt a Waberer's",
-          "url": "https://index.hu/gazdasag/2026/12/15/kapitany-istvan-mfb-waberers-kotveny-visszafizetes/"
-        }
-      ]
-    },
-    {
-      "cim": "Itt az újabb vészjelzés: nagy bajban van a világ egyik legnagyobb autógyártója",
-      "lead": "A Stellantis közel két hónapra felfüggeszti a termelést a dél-olaszországi Melfiben működő üzemében, elsősorban az ellátási láncában tapasztalható fennakadások miatt.",
+      "cim": "Tisza-kormány: új migrációs törvényt jelentett be Magyar Péter, fordulat a szélerőmű-pályázat ügyében",
+      "lead": "Mindössze három nappal az első magyar szélerőmű-pályázat eredményhirdetése után máris újabb, mintegy 400 megawattos tender kiírásáról dönthet a kormány, ráadásul még az év vége előtt megjelennének a pályázati feltételek. Új határvédelmi szabályozáson dolgozik a kormány, amelynek célja az uniós jognak való megfelelés…",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Itt az újabb vészjelzés: nagy bajban van a világ egyik legnagyobb autógyártója",
-          "url": "https://www.portfolio.hu/global/20261215/itt-az-ujabb-veszjelzes-nagy-bajban-van-a-vilag-egyik-legnagyobb-autogyartoja-883890"
+          "cim": "Tisza-kormány: új migrációs törvényt jelentett be Magyar Péter, fordulat a szélerőmű-pályázat ügyében",
+          "url": "https://www.portfolio.hu/gazdasag/20261216/tisza-kormany-uj-migracios-torvenyt-jelentett-be-magyar-peter-fordulat-a-szeleromu-palyazat-ugyeben-883954"
         },
         {
-          "nev": "Magyar Nemzet",
-          "cim": "Világóceán: hol rejtőzik a földkerekség legnagyobb színaranykészlete?",
-          "url": "https://magyarnemzet.hu/tudomany/2026/12/vilagocean-a-legnagyobb-aranytrezor?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "nev": "444",
+          "cim": "Magyar Péter: Bűnözőkkel vagyok körbevéve",
+          "url": "https://444.hu/2026/12/16/magyar-peter-bunozokkel-vagyok-korbeveve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Több mint 12 év börtönre ítélték hűtlen kezelés miatt a volt belügyminisztert Spanyolországban",
-      "lead": "Nem jogerősen több mint 12 év börtönre ítélte a spanyol központi büntetőbíróság Jorge Fernández Díazt, a konzervatív Néppárt (PP) volt belügyminiszterét (2011-2016) közpénzek hűtlen kezelése, bűnpártolás, valamint magántitok megsértése és jogosulatlan feltárása miatt kedden Madridban.",
+      "cim": "Leépítések lesznek a józsefvárosi önkormányzati cégeknél",
+      "lead": "Jövő év elejével több mint száz főt építenének le a hivatalból, az intézményeiktől és a cégeiktől.",
+      "forrasok": [
+        {
+          "nev": "444",
+          "cim": "Leépítések lesznek a józsefvárosi önkormányzati cégeknél",
+          "url": "https://444.hu/2026/12/16/leepitesek-lesznek-a-jozsefvarosi-onkormanyzati-cegeknel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "Index",
+          "cim": "Leépítések lesznek a józsefvárosi önkormányzati cégeknél",
+          "url": "https://index.hu/belfold/2026/12/16/jozsefvarosi-onkormanyzat-letszamleepites-piko-andras/"
+        }
+      ]
+    },
+    {
+      "cim": "Bekavart a vagyonadó, bajban az oligarchák: 80 millió forintért kelt el az Ignotus-portré",
+      "lead": "Néhány szép vétel, de erősen visszafogott licitálókedv a Kieselbach 82. Téli Aukcióján.",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "Bekavart a vagyonadó, bajban az oligarchák: 80 millió forintért kelt el az Ignotus-portré",
+          "url": "https://index.hu/kultur/senkitobbet/2026/12/16/kieselbach-82-teli-aukcio-bereny-robert-ignotus-portre-szekely-bertalan-vagyonado/"
+        },
+        {
+          "nev": "Telex",
+          "cim": "Az MNB 74 millió forintos bírságot szabott ki Mosolykára",
+          "url": "https://telex.hu/gazdasag/2026/12/16/hozleiter-fanny-mosolyka-mnb-birsag-kanari-szigetek-ingalan"
+        }
+      ]
+    },
+    {
+      "cim": "Megszavazták: vége a HUN-REN-korszaknak, januártól átalakul a magyar kutatóhálózat",
+      "lead": "Hét év után ismét a Magyar Tudományos Akadémia alá kerül a hazai kutatóhálózat, miután az Országgyűlés szerdán elfogadta az erről szóló törvénymódosítást. A januártól új néven működő szervezethez februárban az ELTE-hez került négy kutatóközpont is visszatérhet. Stipsicz András, a HUN-REN elnöke abban bízik, hogy ezzel…",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Több mint 12 év börtönre ítélték hűtlen kezelés miatt a volt belügyminisztert Spanyolországban",
-          "url": "https://www.portfolio.hu/global/20261215/tobb-mint-12-ev-bortonre-iteltek-hutlen-kezeles-miatt-a-volt-belugyminisztert-spanyolorszagban-883906"
+          "cim": "Megszavazták: vége a HUN-REN-korszaknak, januártól átalakul a magyar kutatóhálózat",
+          "url": "https://www.portfolio.hu/gazdasag/20261216/megszavaztak-vege-a-hun-ren-korszaknak-januartol-atalakul-a-magyar-kutatohalozat-884070"
         },
         {
-          "nev": "HVG",
-          "cim": "Közpénzek hűtlen kezeléséért több mint 12 év börtönt kapott egy volt spanyol belügyminiszter",
-          "url": "https://hvg.hu/vilag/20261215_volt-spanyol-belugyminiszter-borton-hutlen-kezeles"
+          "nev": "Telex",
+          "cim": "Vége a HUN-REN-nek: megszavazták a kutatóhálózat átalakítását",
+          "url": "https://telex.hu/techtud/2026/12/16/hun-ren-magyar-tudomanyos-akademia-kutatohalozat-torvenymodositas-orszaggyules-szavazas-tudomanypolitika"
         }
       ]
     },
     {
-      "cim": "Olimpia: az öttusa, a vízilabda és a nyíltvízi úszás is kikerülhet a programból",
-      "lead": "Magyar sikerszakágak helye került veszélybe a NOB bejelentése alapján.",
-      "forrasok": [
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "Olimpia: az öttusa, a vízilabda és a nyíltvízi úszás is kikerülhet a programból",
-          "url": "https://magyarnemzet.hu/sport/2026/12/olimpia-2032-program-ottusa-vizilabda-nyiltvizi-uszas?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "Index",
-          "cim": "Lesújtó hír: kikerülhet a vízilabda a 2032-es olimpia programjából",
-          "url": "https://index.hu/sport/vizilabda/2026/12/15/olimpia-brisbane-2032-nob-vizilabda-ottusa-nyilt-vizi-uszas-nem-lesz-ott/"
-        }
-      ]
-    },
-    {
-      "cim": "Magyar Péter: Szánalmas, hogy a Fidesz a lezárás és Magyarország ellen szavazott",
-      "lead": "A Fidesz nyolc éven át követelte a Magyarország elleni uniós eljárás lezárását, most mégsem szavazta meg.",
+      "cim": "Magyar Péter: Orbánnak nemcsak egy veje van, hanem kettő. Kedves Tamás, bújj ki a fényre, és meséld el, milyen megbízásokat kaptál a kedves apóstól!",
+      "lead": "A kormányfő a parlamentben, napirend előtt hozta elő váratlanul Szokira Tamás nevét, aki szerinte a médiában, például az Indexnél, TV2-nél, Hont Andrásnál és a Nyugat-Balkánon intézett dolgokat Orbánnak. Emellett pedig a kormányfő szokás szerint nekiment Rétvárinak, Toroczkainak és Bókának, akik bírálták a hetes…",
       "forrasok": [
         {
           "nev": "444",
-          "cim": "Magyar Péter: Szánalmas, hogy a Fidesz a lezárás és Magyarország ellen szavazott",
-          "url": "https://444.hu/2026/12/15/magyar-peter-szanalmas-hogy-a-fidesz-a-lezaras-es-magyarorszag-ellen-szavazott?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Magyar Péter: Orbánnak nemcsak egy veje van, hanem kettő. Kedves Tamás, bújj ki a fényre, és meséld el, milyen megbízásokat kaptál a kedves apóstól!",
+          "url": "https://444.hu/2026/12/16/magyar-peter-orbannak-nem-csak-egy-veje-van-hanem-ketto-kedves-tamas-bujj-ki-a-fenyre-es-meseld-el-milyen-megbizasokat-kaptal-a-kedves-apostol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         },
         {
           "nev": "Index",
-          "cim": "Magyar Péter ünnepelt a BMW-gyárban, a Fidesz nem hagyta szó nélkül",
-          "url": "https://index.hu/gazdasag/2026/12/15/magyar-peter-bmw-gyar-debrecen-kapitany-istvan/"
+          "cim": "Magyar Péter: Nem a maffiózókkal, hanem az emberekkel akarunk kiegyezni",
+          "url": "https://index.hu/belfold/2026/12/16/magyar-peter-interju-alkotmanyvedelmi-hivatal-megfigyeles-parlament-alkotmanyozas/"
         }
       ]
     },
     {
-      "cim": "Megkezdődtek a kifizetések Balásy Gyula cégénél, de még sok alvállalkozó vár a pénzére",
-      "lead": "A további teljesítések ellenőrzése és a kifizetések folyamatosan zajlanak.",
+      "cim": "Átalakítja a határon túli sporttámogatások rendszerét a kormány",
+      "lead": "A jövőben azokat az egyesületeket támogatják, amelyek a lehető legtöbb gyerek számára biztosítanak rendszeres sportolási lehetőséget.",
       "forrasok": [
-        {
-          "nev": "Index",
-          "cim": "Megkezdődtek a kifizetések Balásy Gyula cégénél, de még sok alvállalkozó vár a pénzére",
-          "url": "https://index.hu/belfold/2026/12/15/lounge-event-kft-alvallalkozok-kifizetes-balasy-gyula/"
-        },
         {
           "nev": "HVG",
-          "cim": "A negyedét már kifizette az alvállalkozóknak Balásy Gyula cége, de továbbra is milliárdokat követelhetnek rajta",
-          "url": "https://hvg.hu/gazdasag/20261215_balasy-gyula-loung-event-alvallalkozok-tartozas-maresz-sportesemenyek-allami-tamogatas-kozpenz"
+          "cim": "Átalakítja a határon túli sporttámogatások rendszerét a kormány",
+          "url": "https://hvg.hu/gazdasag/20261216_sport-hataron-tuli-tamogatas-atalakitas-kormany"
+        },
+        {
+          "nev": "Telex",
+          "cim": "Átalakítja a határon túli sporttámogatások rendszerét a kormány",
+          "url": "https://telex.hu/belfold/2026/12/16/hataron-tuli-sporttamogatasok-tkkm-atalakitas"
         }
       ]
     },
     {
-      "cim": "Merkely Béla testvére is megszólalt, miután a kormánypárti média próbálta hitelteleníteni a szívklinika dolgozóinak levelét",
-      "lead": "A professzor mellett kiálló állásfoglalást a megkérdezett szakdolgozók túlnyomó többsége támogatta.",
+      "cim": "A magyar devizahitelesek védelmére indult uniós eljárás",
+      "lead": "Az Európai Bizottság három új kötelezettségszegési eljárást indított, kettőt továbbléptetett a magyar hatóságokkal szemben.",
       "forrasok": [
         {
-          "nev": "Magyar Nemzet",
-          "cim": "Merkely Béla testvére is megszólalt, miután a kormánypárti média próbálta hitelteleníteni a szívklinika dolgozóinak levelét",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/merkely-bela-testvere-is-megszolalt-miutan-a-kormanyparti-media-probalta-hitelteleniteni-a-szivklinika-dolgozoinak-levelet?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "nev": "Telex",
+          "cim": "A magyar devizahitelesek védelmére indult uniós eljárás",
+          "url": "https://telex.hu/gazdasag/2026/12/16/eu-europai-bizottsag-kotelezettsegszegesi-eljarasok-december-1"
         },
         {
           "nev": "444",
-          "cim": "Nyílt levélben álltak ki Merkely Béla mellett a Városmajori Klinika dolgozói",
-          "url": "https://444.hu/2026/12/15/nyilt-levelben-alltak-ki-merkely-bela-mellett-a-varosmajori-klinika-dolgozoi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Devizahitelesek, átlátható bérek és társaik: hat ügyben indult eljárás Magyarországgal szemben",
+          "url": "https://444.hu/2026/12/16/devizahitelesek-vedelmetol-a-berek-atlathatosagaig-hat-ugyben-is-eljarast-inditott-az-europai-bizottsag-magyarorszaggal-szemben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Nem borult a papírforma, Borbély András kiesett a dartsvébéről",
-      "lead": "A magyar dartsost a jóval esélyesebb északír Daryl Gurney győzte le 3–0-ra.",
+      "cim": "Holttesteket találtak egy lopott bérelhető teherautóban Kaliforniában",
+      "lead": "A bérelhető járműben 15 holttestre, valamint 13 elhamvasztott maradványra bukkantak a rendőrök.",
       "forrasok": [
         {
-          "nev": "444",
-          "cim": "Nem borult a papírforma, Borbély András kiesett a dartsvébéről",
-          "url": "https://444.hu/2026/12/15/nem-borult-a-a-papirforma-borbely-andras-kiesett-a-darts-veberol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "nev": "Telex",
+          "cim": "Holttesteket találtak egy lopott bérelhető teherautóban Kaliforniában",
+          "url": "https://telex.hu/kulfold/2026/12/16/holttesteket-talaltak-egy-lopott-koltozteto-teherautoban-kaliforniaban"
         },
         {
-          "nev": "HVG",
-          "cim": "Harmadszor sem jött össze a bravúr, Borbély András búcsúzott a darts-vb első fordulójában",
-          "url": "https://hvg.hu/sport/20261215_borbely-andras-darts-vilagbajnoksag-daryl-gurney-london-alexandra-palace"
+          "nev": "444",
+          "cim": "Holttesteket, emberi maradványokat találtak egy lopott teherautóban, Kaliforniában",
+          "url": "https://444.hu/2026/12/16/holttesteket-emberi-maradvanyokat-talaltak-egy-lopott-teherautoban-kaliforniaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Értéke az arany árának a többezerszeresére rúg - Pécsett tanítják a létrehozását",
-      "lead": "Az egyetem más úton is igyekszik érdekessé tenni a tananyag elsajátítását, például a PTE-nek saját fejlesztésű, a tanulást segítő videojátéka van",
+      "cim": "Palvin Barbaráék először hozzák kislányukat Magyarországra",
+      "lead": "Karácsony körül a magyar rokonok is találkozhatnak a kis Sylvie-vel.",
       "forrasok": [
         {
+          "nev": "HVG",
+          "cim": "Palvin Barbaráék először hozzák kislányukat Magyarországra",
+          "url": "https://hvg.hu/elet/20261216_eloszor-hozzak-magyarorszagra-a-kislanyukat-palvin-barbaraek"
+        },
+        {
           "nev": "Index",
-          "cim": "Értéke az arany árának a többezerszeresére rúg - Pécsett tanítják a létrehozását",
-          "url": "https://index.hu/bcs/2026/12/16/pecsi-tudomanyegyetem-orvosi-kar-nyilt-nap-pte/"
+          "cim": "Palvin Barbaráék különleges karácsonyra készülnek, kislányuk életében fontos mérföldkő jön",
+          "url": "https://index.hu/mindekozben/poszt/2026/12/16/palvin-barbara-dylan-sprouse-karacsony-magyarorszag/"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-      "lead": "US president says AI talks with Chinese president will include ‘whether or not we want to do mutual guardrails, whether we want to do no guardrails’ Sign up to the Breaking News US email At the G20 last night, Donald Trump made it clear that he believes Ukraine is in part to blame for the continuation of its war with…",
+      "cim": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+      "lead": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw out an $83.3m jury…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Trump says he thinks Putin, not Zelenskyy, wants a deal to end Russia-Ukraine war; US-China to discuss possible AI guardrails – live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "G20 Live Updates: Trump Says He Will Discuss A.I. Guardrails at Xi Dinner",
-          "url": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
-        },
-        {
-          "nev": "Al Jazeera",
-          "cim": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
-          "url": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-      "lead": "Interim leader Delcy Rodríguez says pardon includes ‘around 1,200 people’ as Marco Rubio hails releases Venezuela’s interim president has announced a presidential pardon for more than 1,000 political prisoners. Delcy Rodríguez had promised the pardons two weeks ago, and announced on Monday night that the releases were…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
-          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
-          "url": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html"
+          "cim": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates"
         },
         {
           "nev": "BBC",
-          "cim": "Venezuela pardons more than 1,000 people detained over political protests",
-          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+          "cim": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-      "lead": "Locals welcome Independent Planning Commission decision to reject Bowdens silver project due to potential for ‘irreversible adverse health effects’ Get our breaking news email , free app or daily news podcast A controversial open-cut silver, lead and zinc mine proposed near Mudgee in New South Wales has been rejected…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Lisa’s children played in the dirt near a proposed NSW mine. She’s ‘blown away’ with relief the project has been rejected",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/15/comminity-relief-nsw-mine-bowdens-silver-project-near-mudgee-rejected-health-effects"
-        },
-        {
-          "nev": "Al Jazeera",
-          "cim": "France proposes social media ban for children",
-          "url": "https://www.aljazeera.com/news/2026/12/15/france-proposes-social-media-ban-for-children?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Russia and Ukraine Swap Record Number of POWs",
-      "lead": "The exchange, which is expected to see more than 3,000 prisoners return home, was brokered by the United States.",
-      "forrasok": [
-        {
-          "nev": "New York Times",
-          "cim": "Russia and Ukraine Swap Record Number of POWs",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
-        },
-        {
-          "nev": "BBC",
-          "cim": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cim": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
-      "lead": "A G20 snubbing of President Volodymyr Zelensky and a holiday truce announced without Ukrainian input were taken as indicating that Ukraine came second to Russia.",
-      "forrasok": [
-        {
-          "nev": "New York Times",
-          "cim": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
-          "url": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html"
-        },
-        {
-          "nev": "Al Jazeera",
-          "cim": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-      "lead": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+      "cim": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+      "lead": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
       "forrasok": [
         {
           "nev": "BBC",
-          "cim": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss"
+          "cim": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+          "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
         },
-        {
-          "nev": "Al Jazeera",
-          "cim": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
-          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-      "lead": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
-      "forrasok": [
         {
           "nev": "New York Times",
-          "cim": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
-          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
-        },
-        {
-          "nev": "Al Jazeera",
-          "cim": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss"
+          "cim": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html"
         }
       ]
     },
     {
-      "cim": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-      "lead": "UN rights chief says toll raises questions about conduct of operation involving Haitian police and Salvadorian soldiers Nearly 300 people were recorded to have been killed between 2-10 December in a security operation against criminal gangs in Carrefour, Haiti, the UN has said, adding that the true figures were likely…",
+      "cim": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+      "lead": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​monitor two objects…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
-          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+          "cim": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+          "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "On Trump’s G20 Stage, Europe Remained in the Wings",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/europe-g20-sidelines-trump.html"
+        }
+      ]
+    },
+    {
+      "cim": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+      "lead": "The anti-immigrant agitator, whose real name is Stephen Yaxley-Lennon, was convicted in October of harassing two journalists and causing fear of violence.",
+      "forrasok": [
+        {
+          "nev": "New York Times",
+          "cim": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+          "url": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+          "url": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "India-US trade deal: What's at stake for the Indian economy?",
+      "lead": "India and the US have struck an interim trade deal after months of tariff tensions. Both countries say the agreement will benefit their economies, but some remain wary of its potential impact.",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "India-US trade deal: What's at stake for the Indian economy?",
+          "url": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "How EU-India trade deal will make chocolate and diamonds cheaper",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "AfD control of eastern state tests postwar consensus in Germany",
+      "lead": "Questions of identity, migration and democratic values have turned into major talking points as the rise of the Alternative for Germany party marks a sharp turn from the postwar consensus.",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "AfD control of eastern state tests postwar consensus in Germany",
+          "url": "https://www.dw.com/en/afd-control-of-eastern-state-tests-postwar-consensus-in-germany/a-80229498?maca=en-rss-en-world-4025-rdf"
         },
         {
           "nev": "BBC",
-          "cim": "UN decries Haiti raids that killed nearly 300 people",
-          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+          "cim": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
-      "lead": "Highway patrol says festive displays can be mistaken for emergency vehicle lights, after a photo of a decorated van being pulled over sparked backlash online California drivers are getting pulled over for celebrating Christmas too hard this holiday season. The California Highway Patrol (CHP) issued a recent warning to…",
+      "cim": "Khelif empowering a new generation of female boxers",
+      "lead": "",
+      "forrasok": [
+        {
+          "nev": "Al Jazeera",
+          "cim": "Khelif empowering a new generation of female boxers",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
+      "lead": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board A Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that contributed to two recent patient deaths. New public services ombudsman findings, published on…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "‘Officer Grinch’: California drivers warned against decorating cars with Christmas lights",
-          "url": "https://www.theguardian.com/us-news/2026/dec/15/california-drivers-christmas-lights-car-warning"
+          "cim": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths"
         }
       ]
     },
     {
-      "cim": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-      "lead": "Sudan accuses Ethiopia of backing an RSF build-up along its border as Egypt warns that its own security is at stake.",
+      "cim": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+      "lead": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board Andy Burnham’s growth agenda risks being undermined if he delays welfare changes and fails to press ahead with a third runway at Heathrow, according to the City…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news"
+        }
+      ]
+    },
+    {
+      "cim": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
+      "lead": "Far-right figure, whose real name is Stephen Yaxley-Lennon, has forced innocent people to change their name, go into hiding and even flee the country Tommy Robinson given suspended sentence for campaign of harassment against journalists It started as an ordinary Saturday in the peak of summer when Quroum Beg took his…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook"
+        }
+      ]
+    },
+    {
+      "cim": "Papuan protesters clash with Indonesian police after deadly riots",
+      "lead": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
       "forrasok": [
         {
           "nev": "Al Jazeera",
-          "cim": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-          "url": "https://www.aljazeera.com/news/2026/12/15/could-sudans-war-spill-into-a-wider-conflict-in-the-horn-of-africa?traffic_source=rss"
+          "cim": "Papuan protesters clash with Indonesian police after deadly riots",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Apartment evictions spark violent clashes in Berlin",
-      "lead": "German police clashed with hundreds of protesters in Berlin following a court-ordered eviction.",
-      "forrasok": [
-        {
-          "nev": "Al Jazeera",
-          "cim": "Apartment evictions spark violent clashes in Berlin",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/apartment-evictions-spark-violent-clashes-in-berlin?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "ICE Deportation Flight Carrying Iranians Heads to Oman",
-      "lead": "A previous effort to deport some of the same people via Pakistan failed last month. This is the first known attempt to use Oman as a transit point for deportation to Iran, rights groups said.",
+      "cim": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+      "lead": "Severe energy shortfalls are hitting the country, a major gas producer, as war compounds decades of policy missteps and underinvestment.",
       "forrasok": [
         {
           "nev": "New York Times",
-          "cim": "ICE Deportation Flight Carrying Iranians Heads to Oman",
-          "url": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html"
+          "cim": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+          "url": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html"
         }
       ]
     }
