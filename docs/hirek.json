@@ -1,365 +1,440 @@
 {
-  "datum": "2026-12-22",
-  "generalva": "2026-12-22T12:51+01:00",
+  "datum": "2026-12-23",
+  "generalva": "2026-12-23T12:40+01:00",
   "hazai": [
     {
-      "cim": "16 év után újra tárgyal a kormány Iványi Gáborék egyházával",
-      "lead": "Megkezdődtek a Magyarországi Evangéliumi Testvérközösség hivatalos tárgyalásai a kormánnyal. Az egyház szerint a megbeszélés bizakodó hangulatban zárult, másfél évtized után először tapasztalták, hogy a kormány „tisztességgel, figyelemmel” fordul feléjük, és szándékot mutat a helyzetük megoldására.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "16 év után újra tárgyal a kormány Iványi Gáborék egyházával",
-          "url": "https://hvg.hu/itthon/20261222_ivanyi-gabor-egyhaz-magyarorszagi-evangeliumi-testverkozosseg-kormany-targyalasok-bodis-kriszta"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Tizenhat év után ült le tárgyalni Iványi Gáborékkal az aktuális kormány",
-          "url": "https://telex.hu/belfold/2026/12/22/magyarorszagi-evangeliumi-testverkozosseg-met-ivanyi-gabor-kormany-targyalas"
-        },
-        {
-          "nev": "444",
-          "cim": "Egy NER-rel később: újra leült tárgyalni a magyar kormány Iványi Gáborékkal",
-          "url": "https://444.hu/2026/12/22/egy-ner-rel-kesobb-ujra-leult-targyalni-a-magyar-kormany-ivanyi-gaborekkal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        }
-      ]
-    },
-    {
-      "cim": "Jövő őszig fizetési haladékot kapott a NER egyik kivételezett építőipari vállalkozása",
-      "lead": "A csődegyezség nem jött össze, de a hitelezők belementek, hogy meghosszabbítsák a fizetési moratóriumot. Jövő szeptember végéig kapott időt a Bayer Construct, hogy rendezze a tartozásait.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Jövő őszig fizetési haladékot kapott a NER egyik kivételezett építőipari vállalkozása",
-          "url": "https://hvg.hu/gazdasag/20261222_jovo-oszig-fizetesi-haladekot-kapott-a-bayer-construct-zrt-ner-epitoipar-csodegyezseg-moratorium"
-        },
-        {
-          "nev": "444",
-          "cim": "Kapott egy év haladékot a csődeljárás alá vont NER-óriáscég",
-          "url": "https://444.hu/2026/12/22/kapott-egy-ev-haladekot-a-csodeljaras-ala-vont-ner-oriasceg?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Meghosszabbították a Bayer Construct fizetési haladékát",
-          "url": "https://telex.hu/gazdasag/2026/12/22/meghosszabbitottak-a-bayer-construct-fizetesi-haladekat"
-        }
-      ]
-    },
-    {
-      "cim": "Surányi György szerint Magyar Péter megszorít, de nem eléggé",
-      "lead": "Szimpátiával figyeli a Magyar-kormány gazdasági programját, de meglepné, ha tartani tudnák. Surányi György kétszeres MNB-elnök egy interjúban beszélt többek között a forinterősödés kockázatairól, az euróbevezetés esélyeiről, a Fidesz-kormány szent teheneiről és Matolcsy „bűnösen rossz” döntéseiről.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Surányi György szerint Magyar Péter megszorít, de nem eléggé",
-          "url": "https://hvg.hu/gazdasag/20261222_suranyi-gyorgy-magyar-peter-gazdasagpolitikajarol-eurobevezetes-forinterosodes-gazdasagi-novekedes"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Magyar Péter szerint a Nemzeti Nyomozó Iroda házkutatást tartott egy Rétvári Bencéhez köthető alapítványnál",
-          "url": "https://telex.hu/belfold/2026/12/22/nemzeti-nyomozo-iroda-hazkutatas-retvari-bencehez-kotheto-alapitvany-magyar-peter"
-        },
-        {
-          "nev": "444",
-          "cim": "Magyar Péter a bicskei gyermekotthon történetével reagált a karácsonyról szónokoló Rétvári Bencének",
-          "url": "https://444.hu/2026/12/22/magyar-peter-a-bicskei-gyermekotthon-tortenetevel-reagalt-a-karacsonyrol-szonokolo-retvari-bencenek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        }
-      ]
-    },
-    {
-      "cim": "Más nevére szóló útlevéllel utazhatott a Karib-térségben eltűnt magyar férfi",
-      "lead": "A hatóságok szerint az eltűntként keresett férfi olyan útlevelet használt, amelyet már 2025-ben érvénytelenítettek, miután annak jogos tulajdonosa bejelentette az okmány elvesztését.",
-      "forrasok": [
-        {
-          "nev": "Telex",
-          "cim": "Más nevére szóló útlevéllel utazhatott a Karib-térségben eltűnt magyar férfi",
-          "url": "https://telex.hu/kulfold/2026/12/22/karib-terseg-eltunt-magyar-ferfi-saint-kitts-es-nevis-alnev"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Érvénytelen útlevéllel utazhatott a Karib-térségben eltűnt magyar férfi",
-          "url": "https://hvg.hu/itthon/20261222_hamis-utlevel-utazas-karib-terseg-eltunt-magyar-ferfi"
-        },
-        {
-          "nev": "Index",
-          "cim": "Fordulat a Karib-térségben eltűnt magyar férfi ügyében, más személy útlevelével utazhatott",
-          "url": "https://index.hu/kulfold/2026/12/22/eltunt-ferfi-karibi-terseg-saint-kitts-nevis-rendorseg-utlevel/"
-        }
-      ]
-    },
-    {
-      "cim": "Őrizetbe vették a belgrádi főpolgármestert",
-      "lead": "Őrizetbe vették Aleksandar Šapićot, Belgrád főpolgármesterét kedden, a politikus ellen a sajtóértesülések szerint engedély nélküli építkezés miatt indult eljárás – számolt be a Radar című szerb hetilap.",
+      "cim": "Meghalt a neves szívsebész, Papp Lajos",
+      "lead": "78 éves korában elhunyt Papp Lajos szívsebész professzor – tudatta családja a Széchenyi-díjas orvos honlapján .",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Őrizetbe vették a belgrádi főpolgármestert",
-          "url": "https://www.portfolio.hu/global/20261222/orizetbe-vettek-a-belgradi-fopolgarmestert-885203"
+          "cim": "Meghalt a neves szívsebész, Papp Lajos",
+          "url": "https://www.portfolio.hu/gazdasag/20261223/meghalt-a-neves-szivsebesz-papp-lajos-885439"
         },
         {
-          "nev": "Index",
-          "cim": "Őrizetbe vették Belgrád főpolgármesterét egy építkezés miatt",
-          "url": "https://index.hu/kulfold/2026/12/22/belgrad-fopolgarmester-letartoztatas/"
-        }
-      ]
-    },
-    {
-      "cim": "Áll a bál, Hadházy Ákos csalással vádolta meg Vitézy Dávidot",
-      "lead": "A volt képviselő szerint negyvenmilliárd forinttal túlárazták az osztrákok a vasúti tendert.",
-      "forrasok": [
+          "nev": "Telex",
+          "cim": "Meghalt Papp Lajos szívsebész",
+          "url": "https://telex.hu/belfold/2026/12/23/papp-lajos-szivsebesz-meghalt"
+        },
+        {
+          "nev": "444",
+          "cim": "Meghalt Papp Lajos szívsebész",
+          "url": "https://444.hu/2026/12/23/meghalt-papp-lajos-szivsebesz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
         {
           "nev": "Magyar Nemzet",
-          "cim": "Áll a bál, Hadházy Ákos csalással vádolta meg Vitézy Dávidot",
-          "url": "https://magyarnemzet.hu/gazdasag/2026/12/hadhazy-akos-vitezy?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "cim": "Elhunyt Papp Lajos szívsebész",
+          "url": "https://magyarnemzet.hu/belfold/2026/12/elhunyt-papp-lajos-szivsebesz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
         },
         {
           "nev": "Index",
-          "cim": "„Sehol nem neveztem lódoktornak, kérem, ne hazudjon” – egymásnak esett Vitézy Dávid és Hadházy Ákos",
-          "url": "https://index.hu/belfold/2026/12/22/hadhazy-akos-vitezy-david-vasutfejlesztes-meszaros-lorinc/"
+          "cim": "Meghalt Papp Lajos Széchenyi-díjas szívsebész",
+          "url": "https://index.hu/belfold/2026/12/23/papp-lajos-szivsebesz-szivklinika-meghalt-elhunyt-pecs-professzor/"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Meghalt Papp Lajos szívsebész",
+          "url": "https://hvg.hu/itthon/20261223_meghalt-papp-lajos-szivsebesz"
         }
       ]
     },
     {
-      "cim": "Egymásnak esett a mutyit kiáltó Hadházy és Vitézy az új kormány első nagy vasúti tendere miatt",
-      "lead": "Hadházy Ákos szerint a Tisza-kormány Lázár Jánosék gyakorlatát folytatva „mutyizik” a Szeged–Kiskunfélegyháza közötti vasúti szakasz újjáépítésnél. Vitézy Dávid visszautasította a mutyizást, és szakmai választ adott, ám Hadházynak ezután is maradtak kétségei.",
+      "cim": "Amerikai csipek működtették az amerikai erőket támadó iráni drónokat",
+      "lead": "Bár az Egyesült Államok tiltja a csipek értékesítését Iránnak, az idén Délkelet-Ázsián és Kínán keresztül csempésztek alkatrészeket az országba.",
       "forrasok": [
         {
+          "nev": "444",
+          "cim": "Amerikai csipek működtették az amerikai erőket támadó iráni drónokat",
+          "url": "https://444.hu/2026/12/23/amerikai-csipek-mukodtettek-az-amerikai-eroket-tamado-irani-dronokat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
           "nev": "HVG",
-          "cim": "Egymásnak esett a mutyit kiáltó Hadházy és Vitézy az új kormány első nagy vasúti tendere miatt",
-          "url": "https://hvg.hu/itthon/20261222_hadhazy-akos-vitezy-david-mutyi-vasuti-tender"
+          "cim": "NYT: Iráni drónokban talált Nvidia-chipeket az amerikai hírszerzés",
+          "url": "https://hvg.hu/tudomany/20261223_iran-dronok-nvidia-chipek-amerikai-hirszerzes-cia-new-york-times"
         },
         {
           "nev": "Telex",
-          "cim": "Összefeszült Hadházy és Vitézy: kell-e egy speciális vasútépítő gépsor egy tenderbe",
-          "url": "https://telex.hu/belfold/2026/12/22/hadhazy-akos-szeged-kiskunfelegyhaza-vasut-tender-vitezy-david-nagygepes-vaganyepites"
-        }
-      ]
-    },
-    {
-      "cim": "Idén már 463 feljelentést tettek a segélyhívók rendeltetésellenes használata miatt",
-      "lead": "Pósfai Gábor belügyminiszter szerint a több mint 3,7 millió hívás 56 százaléka nem igényelte a készenléti szervek intézkedését.",
-      "forrasok": [
-        {
-          "nev": "Telex",
-          "cim": "Idén már 463 feljelentést tettek a segélyhívók rendeltetésellenes használata miatt",
-          "url": "https://telex.hu/belfold/2026/12/22/segelyhivo-112-visszaeles-feljelentesek"
+          "cim": "The New York Times: Az Nvidia csipjeit találta meg iráni drónokban az amerikai hírszerzés",
+          "url": "https://telex.hu/techtud/2026/12/23/nvidia-csipek-iran-dron-usa"
         },
         {
           "nev": "Index",
-          "cim": "Feljelentést tett a Miniszterelnökség a Fidesz pártalapítványának operaházi rendezvénye miatt",
-          "url": "https://index.hu/belfold/2026/12/22/okovacs-szilveszter-fidesz-magyar-allami-operahaz-atvilagitas-feljelentes/"
+          "cim": "Saját technológiájával támadtak Amerikára: Nvidia chipeket találtak az iráni drónokban",
+          "url": "https://index.hu/kulfold/2026/12/23/iran-dron-nvidia-chip-egyesult-allamok-hirszerzes-kozel-kelet/"
         }
       ]
     },
     {
-      "cim": "Meghalt a Maffiózók sztárja",
-      "lead": "Richard Portnow 79 éves volt, egyes források szerint öngyilkos lett.",
-      "forrasok": [
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "Meghalt a Maffiózók sztárja",
-          "url": "https://magyarnemzet.hu/kultura/2026/12/maffiozok-sztarja-meghalt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Meghalt Richard Portnow, a Maffiózók című sorozat színésze",
-          "url": "https://hvg.hu/kultura/20261222_meghalt-richard-portnow-maffiozok-sorozat-szinesze"
-        }
-      ]
-    },
-    {
-      "cim": "Jó a hangulat az európai tőzsdéken",
-      "lead": "Esnek az ázsiai tőzsdék kedd reggel, elsősorban a chipgyártók részvényeit adják a befektetők, miután az amerikai kongresszus újabb, Kínát célzó exportkorlátozásokat hagyott jóvá. A lépés ismét felerősítette a mesterséges intelligenciához kapcsolódó tőzsdei rali fenntarthatóságával kapcsolatos aggodalmakat. Az amerikai…",
-      "forrasok": [
-        {
-          "nev": "Portfolio",
-          "cim": "Jó a hangulat az európai tőzsdéken",
-          "url": "https://www.portfolio.hu/uzlet/20261222/jo-a-hangulat-az-europai-tozsdeken-885125"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Magyar Péteréknek is figyelmeztetés a nyugat-európai forradalmi hangulat",
-          "url": "https://hvg.hu/360/20261222_hvg-inflacio-dragulas-z-generacio-lazadas-gdp-allamadossag-vasarloero-lakhatas"
-        }
-      ]
-    },
-    {
-      "cim": "Pénzbüntetésre ítélték a repülőtéri rakodókat, akik feltörtek egy bőröndöt, és ellopták belőle a pénztárcát",
-      "lead": "Lenyúlták a készpénzt és a bankkártyát is.",
+      "cim": "Visszaérkezett 5 milliárd forint az NKA-hoz",
+      "lead": "A minisztérium átnézte a korábbi támogatásokat, a vizsgálatok során több esetben is felmerült, hogy a kedvezményezettek politikai célból kaptak pénzt.",
       "forrasok": [
         {
           "nev": "Telex",
-          "cim": "Pénzbüntetésre ítélték a repülőtéri rakodókat, akik feltörtek egy bőröndöt, és ellopták belőle a pénztárcát",
-          "url": "https://telex.hu/belfold/2026/12/22/repuloteri-rakodo-feltortek-egy-borondot-es-elloptak-egy-utas-penztarcajat"
+          "cim": "Visszaérkezett 5 milliárd forint az NKA-hoz",
+          "url": "https://telex.hu/karakter/kultura/2026/12/23/nka-5-1-milliard-forint-visszaerkezes-tarr-zoltan"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Már több mint 5,1 milliárd forintot fizettek vissza az NKA-nak",
+          "url": "https://hvg.hu/itthon/20261223_nemzeti-kulturalis-alap-nka-visszafizetesek-otmilliard-forint-tarr-zoltan"
         },
         {
           "nev": "444",
-          "cim": "Reptéri rakodók loptak bőröndből Ferihegyen",
-          "url": "https://444.hu/2026/12/22/repteri-rakodok-loptak-borondbol-ferihegyen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Több mint 5 milliárd forint érkezett vissza az NKA-hoz",
+          "url": "https://444.hu/2026/12/23/tobb-mint-5-milliard-forint-erkezett-vissza-az-nka-hoz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "Index",
+          "cim": "Több mint 5,1 milliárd forint érkezett vissza a Nemzeti Kulturális Alaphoz",
+          "url": "https://index.hu/kultur/2026/12/23/nka-nemzeti-kulturalis-alap-kollegium-testulet-ellenorzes-tamogatas/"
         }
       ]
     },
     {
-      "cim": "Ultimátumot kapott Európa, orosz inváziótól tart a NATO hatalma – Háborús hírek kedden",
-      "lead": "A Politico értesülései szerint az Egyesült Államok főtárgyalói lényegében egy ultimátumot adtak Európának, hogy jussanak megállapodásra Moszkvával. A Reuters értesülései szerint Varsó az Oroszországhoz tartozó kalinyingrádi terület határának megerősítése mellett határozott, mintegy 700 kilométer hosszan épül fel a…",
+      "cim": "Feljelentést tett a Belügyminisztérium több, titkosszolgálatokat érintő ügyben",
+      "lead": "Az Alkotmányvédelmi Hivatal mellett a Nemzetbiztonsági Szakszolgálatnál merültek fel gyanús ügyek.",
       "forrasok": [
         {
-          "nev": "Portfolio",
-          "cim": "Ultimátumot kapott Európa, orosz inváziótól tart a NATO hatalma – Háborús hírek kedden",
-          "url": "https://www.portfolio.hu/global/20261222/ultimatumot-kapott-europa-orosz-invaziotol-tart-a-nato-hatalma-haborus-hirek-kedden-885137"
+          "nev": "HVG",
+          "cim": "Feljelentést tett a Belügyminisztérium több, titkosszolgálatokat érintő ügyben",
+          "url": "https://hvg.hu/itthon/20261223_feljelentes-belugyminiszterium-titkosszolgalatok"
+        },
+        {
+          "nev": "Index",
+          "cim": "Feljelentéseket tett a Belügyminisztérium titkosszolgálatokat érintő ügyekben",
+          "url": "https://index.hu/belfold/2026/12/23/belugyminiszterium-feljelentes-titkosszolgalat-nemzetbiztonsagi-szakszolgalat-alkotmanyvedelmi-hivatal/"
+        },
+        {
+          "nev": "Telex",
+          "cim": "A titkosszolgálatokat érintő ügyekben tett feljelentéseket a Belügyminisztérium",
+          "url": "https://telex.hu/belfold/2026/12/23/a-titkosszolgalatokat-erinto-ugyekben-tett-feljelenteseket-a-belugyminiszterium"
+        },
+        {
+          "nev": "444",
+          "cim": "Feljelentéseket tett a Belügyminisztérium titkosszolgálatokat érintő ügyekben",
+          "url": "https://444.hu/2026/12/23/feljelenteseket-tett-a-belugyminiszterium-titkosszolgalatokat-erinto-ugyekben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Koncz Gábor Clint Eastwoodról: Mindig olyan szerettem volna lenni, mint ő",
+      "lead": "A Kossuth-díjas színész az Indextől értesült példaképe haláláról.",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "Koncz Gábor Clint Eastwoodról: Mindig olyan szerettem volna lenni, mint ő",
+          "url": "https://index.hu/kultur/2026/12/23/koncz-gabor-clint-eastwood-halalhir-megemlekezes-szinmuveszet-szinkron-gyasz/"
+        },
+        {
+          "nev": "444",
+          "cim": "Meghalt Clint Eastwood",
+          "url": "https://444.hu/2026/12/23/meghalt-clint-eastwood?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "Meghalt Clint Eastwood",
+          "url": "https://magyarnemzet.hu/kultura/2026/12/clint-eastwood-meghalt-halalhir-gyaszhir?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        }
+      ]
+    },
+    {
+      "cim": "Trump: Nincs azonnali terv további katonai akciókra Iránban",
+      "lead": "Az amerikai elnök Gadi Ejzenkot új izraeli kormányfővel találkozott. Lekerült a napirendről egy Irán elleni azonnali támadás lehetősége, és Donald Trump megerősítette, hogy Izrael visszaadja Szíriának a megszállt területeket.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Trump: Nincs azonnali terv további katonai akciókra Iránban",
+          "url": "https://hvg.hu/vilag/20261223_donald-trump-gadi-ejzenkot-talalkozo-izrael-egyesult-allamok-iran"
+        },
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "Trump az Eisenkottal tartott tárgyalás után: nincs azonnali terv új katonai akcióra Irán ellen",
+          "url": "https://magyarnemzet.hu/kulfold/2026/12/trump-eisenkot-targyalas-iran?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        },
+        {
+          "nev": "444",
+          "cim": "Trump Iránról: Nincs azonnali terv további katonai műveletre",
+          "url": "https://444.hu/2026/12/23/trump-iranrol-nincs-azonnali-terv-tovabbi-katonai-muveletre?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Alekszandar Vucsics: Én állok az első helyen a letartóztatandók listáján",
+      "lead": "A bukott volt szerb köztársasági elnök szerint a korábbi hatalom vezető tisztségviselői ellen indított büntetőeljárások valódi célpontja ő maga.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Alekszandar Vucsics: Én állok az első helyen a letartóztatandók listáján",
+          "url": "https://hvg.hu/vilag/20261223_alekszandar-vucsics-en-allok-az-elso-helyen-a-letartoztatandok-listajan"
+        },
+        {
+          "nev": "Index",
+          "cim": "Alekszandar Vucsics már a letartóztatására készül, százezrek fordulhattak el tőle",
+          "url": "https://index.hu/kulfold/2026/12/23/szerbia-alekszandar-vucsics-letartoztatas-szerb-halado-part-elnokvalasztas/"
+        }
+      ]
+    },
+    {
+      "cim": "Javier Milei sírást imitálva gúnyolódott az ellenzéki képviselőkön, miután elfogadták az argentin költségvetést",
+      "lead": "Az argentin elnök váratlanul felbukkant az ülésterem egyik páholyában.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Javier Milei sírást imitálva gúnyolódott az ellenzéki képviselőkön, miután elfogadták az argentin költségvetést",
+          "url": "https://telex.hu/kulfold/2026/12/23/javier-milei-sirast-imitalva-mutogatott-az-ellenzeknek-az-argentin-koltsegvetes-elfogadasa-utan"
+        },
+        {
+          "nev": "444",
+          "cim": "Argentin abszolút filmszínház: Javier Milei sírást imitálva mutogatott az ellenzéknek, miután elfogadták a költségvetést",
+          "url": "https://444.hu/2026/12/23/argentin-abszolut-filmszinhaz-javier-milei-sirast-imitalva-mutogatott-az-ellenzeknek-miutan-elfogadtak-a-koltsegvetest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Kiadták a pedagógus-bértáblát Lannert Juditék, a tanárok 5,5, segítőik 15 százalékos emelést kaphatnak",
+      "lead": "A kutatótanárok fizetése akár 2 millió forintot is elérheti jövőre. A nevelő-oktatói munkát segítők bére 15 százalékkal emelkedhet.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Kiadták a pedagógus-bértáblát Lannert Juditék, a tanárok 5,5, segítőik 15 százalékos emelést kaphatnak",
+          "url": "https://hvg.hu/gazdasag/20261223_pedagogus-beremeles-bertabla-fizetesemeles-oktatasi-es-gyermekugyi-miniszterium-rendelettervezet"
+        },
+        {
+          "nev": "Telex",
+          "cim": "Egyénenként 5,5 százalékpontos béremelést kaphatnak a pedagógusok és a szakképzésben dolgozók",
+          "url": "https://telex.hu/belfold/2026/12/23/tarsadalmi-egyeztetes-indult-a-2027-es-pedagogus-es-oktatoi-beremelesrol"
+        }
+      ]
+    },
+    {
+      "cim": "Maradhatnak az izraeli kémszoftverek a Tisza-kormány alatt is, de Rogán Antal közvetítőit kihagynák az üzletből",
+      "lead": "Közvetlenül a gyártótól vásárolnának Magyar Péterék.",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "Maradhatnak az izraeli kémszoftverek a Tisza-kormány alatt is, de Rogán Antal közvetítőit kihagynák az üzletből",
+          "url": "https://index.hu/belfold/2026/12/23/titkosszolgalat-megfigyeles-hirszerzes-szoftver-kormany-szerzodes-cobwebs/"
+        },
+        {
+          "nev": "444",
+          "cim": "A kormány továbbra is használná az izraeli kémszoftvereket, amiket a Rogán-közeli közvetítőcég kihagyásával szerezne be",
+          "url": "https://444.hu/2026/12/23/a-kormany-tovabbra-is-hasznalna-az-izraeli-kemszoftvereket-amiket-a-rogan-kozeli-kozvetitoceg-kihagyasaval-szerezne-be?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Soproni Tamás nem engedi be Terézvárosba a Wolt robotfutárjait",
+      "lead": "Hét éve polgármester, de még egyetlen olyan lakossági panaszt sem kapott, hogy a járdákon túlságosan kevés lenne az önvezető kézbesítő robot – írta.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Soproni Tamás nem engedi be Terézvárosba a Wolt robotfutárjait",
+          "url": "https://hvg.hu/itthon/20261223_soproni-tamas-terezvaros-wolt-robotfutar"
+        }
+      ]
+    },
+    {
+      "cim": "Az Európai Bizottság 9 milliárd eurót folyósított Magyarországnak",
+      "lead": "Ez a világjárvány utáni helyreállítást, gazdasági növekedést és versenyképességet támogató uniós program (RRF) zárókifizetése.",
+      "forrasok": [
+        {
+          "nev": "444",
+          "cim": "Az Európai Bizottság 9 milliárd eurót folyósított Magyarországnak",
+          "url": "https://444.hu/2026/12/23/az-europai-bizottsag-9-milliard-eurot-folyositott-magyarorszagnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
-      "lead": "Israeli government steps up protection for security minister after weekend of far-right violence. Plus our writers on the best of this year’s television Good morning. Israel’s new prime minister, Gadi Eisenkot, will meet Donald Trump today for a high-stakes summit that both sides hope will begin to repair an alliance…",
+      "cim": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "lead": "Missile and drone strikes launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia pounded Ukraine with missiles and drones overnight, plunging Kyiv into darkness and killing at least 10 people across the country, hours before a Christmas truce was due to take effect. The assault on…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel"
+          "cim": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+          "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
         },
         {
-          "nev": "Al Jazeera",
-          "cim": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
-          "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-      "lead": "Officials in Greece say the 150 sq metre floor at Mieza is one of the finest surviving artworks of the classical era Archaeologists working at the royal gymnasium in northern Greece where Aristotle once taught Alexander the Great have unearthed a remarkable mosaic that officials have described as one of the finest…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Huge mosaic found at ‘world’s first university’ where Aristotle taught Alexander the Great",
-          "url": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece"
+          "nev": "Deutsche Welle",
+          "cim": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+          "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf"
         },
         {
           "nev": "BBC",
-          "cim": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-          "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Drone Strike in Iraq Kills Several Iranians",
-      "lead": "Iraq’s prime minister condemned the attack on a civilian vehicle as a violation of the country’s sovereignty, but did not say who might be responsible.",
-      "forrasok": [
-        {
-          "nev": "New York Times",
-          "cim": "Drone Strike in Iraq Kills Several Iranians",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+          "cim": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-          "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-      "lead": "Yair Golan says ‘elected officials are under attack’ after violent far-right protests and incitement by opposition politicians Israel has increased protection for the security minister, Yair Golan, after a week of violent far-right protests and incitement by opposition politicians prompted warnings that Benjamin…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
-          "url": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+          "cim": "Israeli attacks kill at least four people in Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss"
         },
         {
           "nev": "New York Times",
-          "cim": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
-          "url": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+          "cim": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
         }
       ]
     },
     {
-      "cim": "Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband",
-      "lead": "Mohammed Hassan, 38, is last of the defendants to be sentenced after he was recruited online by Philip Young A man who sexually assaulted a woman who was raped and drugged by her ex-husband and other strangers he had recruited online has been jailed for eight years. Mohammed Hassan, 38, was the last of the defendants…",
+      "cim": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+      "lead": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Sixth man jailed for abusing Joanne Young after she was drugged by ex-husband",
-          "url": "https://www.theguardian.com/society/2026/dec/22/man-mohammed-hassan-jailed-sexual-assault-joanne-young"
-        }
-      ]
-    },
-    {
-      "cim": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "lead": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-      "forrasok": [
+          "cim": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
+          "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+        },
         {
           "nev": "BBC",
-          "cim": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-      "lead": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
-      "forrasok": [
-        {
-          "nev": "BBC",
-          "cim": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
-          "url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
-      "lead": "‘Status quo has failed’, says New York representative Greg Meeks after unanimous passage of Export Controls Modernization Act Hello and welcome to the US politics blog. Lawmakers doubled down on Congress’s latest rebuke of president Donald Trump after passing a law aimed at blocking China’s access to highly sensitive…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
-          "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
-        }
-      ]
-    },
-    {
-      "cim": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
-      "lead": "Plans for the Household Energy Payment will see almost three quarters of a million homes that need it miss out Andy Burnham has confirmed that he wants his new version of the House of Lords to be elected on the basis of a regional list system. In his interview with the Parenting Hell with Rob Beckett and Josh…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "MPs say poorest households should get up to £250 extra winter fuel bill help to offset ‘grossly unfair’ flaws in government’s scheme – UK politics live",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news"
-        }
-      ]
-    },
-    {
-      "cim": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-      "lead": "Philip Young, who invited men to sexually assault his unconscious wife, will serve at least 24 years, a judge ruled. The case echoed that of Gisèle Pelicot in France.",
-      "forrasok": [
-        {
-          "nev": "New York Times",
-          "cim": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
-          "url": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
-        }
-      ]
-    },
-    {
-      "cim": "India vs Sri Lanka LIVE: First T20 cricket international",
-      "lead": "Follow updates with live build-up, toss and team news coverage in our text commentary stream; Sooryavanshi headlines.",
-      "forrasok": [
+          "cim": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        },
         {
           "nev": "Al Jazeera",
-          "cim": "India vs Sri Lanka LIVE: First T20 cricket international",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/22/india-vs-sri-lanka-live-first-t20-cricket-international?traffic_source=rss"
+          "cim": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "lead": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
+      "cim": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+      "lead": "As Hezbollah calls on Lebanon's prime minister and president to step down, the confrontation between the two sides intensifies over government efforts to force the Iran-backed group to disarm.",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+          "url": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+          "url": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "What to Know About the Anti-Government Protests in Israel",
+      "lead": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
       "forrasok": [
         {
           "nev": "New York Times",
-          "cim": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-          "url": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html"
+          "cim": "What to Know About the Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+        },
+        {
+          "nev": "BBC",
+          "cim": "What we know about Ukraine's new ballistic missile",
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+      "lead": "Ex-central bank governor Dejan Šoškić wins nomination after election that followed nearly two years of protests The Serbian student movement that won a historic election in October has nominated the former central bank governor Dejan Šoškić for prime ⁠minister. Candidates ​backed by student protesters secured a…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "Serbia’s student movement picks new PM in aftermath of deadly factory blast",
+          "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+          "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Hollywood monument Clint Eastwood has died",
+      "lead": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "Hollywood monument Clint Eastwood has died",
+          "url": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "US homeland security orders Somali refugees to leave country or be deported",
+      "lead": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "US homeland security orders Somali refugees to leave country or be deported",
+          "url": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "US says all Somali refugees must leave by February 15 or face deportation",
+          "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+      "lead": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders For anyone interested in books and political history, Christmas came early this year. In No 10 there is a cabinet library. Ever since the 1920s, there has been a tradition of ministers donating a…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update"
+        }
+      ]
+    },
+    {
+      "cim": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+      "lead": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "forrasok": [
+        {
+          "nev": "New York Times",
+          "cim": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+          "url": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html"
+        }
+      ]
+    },
+    {
+      "cim": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "lead": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "forrasok": [
+        {
+          "nev": "BBC",
+          "cim": "Kenya declares itself free of Ebola after 42 days with no new cases",
+          "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+      "lead": "Mahmood Shah Habibi disappeared in Afghanistan in 2022 about a week after the C.I.A. killed Al Qaeda’s leader in Kabul. Afghan officials had previously denied holding Mr. Habibi.",
+      "forrasok": [
+        {
+          "nev": "New York Times",
+          "cim": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
+          "url": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html"
+        }
+      ]
+    },
+    {
+      "cim": "Trump confirms deal to sell historic property near White House to his library foundation",
+      "lead": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+      "forrasok": [
+        {
+          "nev": "BBC",
+          "cim": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
