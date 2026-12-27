@@ -1,405 +1,425 @@
 {
-  "datum": "2026-12-26",
-  "generalva": "2026-12-26T12:08+01:00",
+  "datum": "2026-12-27",
+  "generalva": "2026-12-27T12:18+01:00",
   "hazai": [
     {
-      "cim": "169 helyszínre riasztották a tűzoltókat karácsony első napján",
-      "lead": "Országszerte 169 helyszínre riasztották a tűzoltókat karácsony első napján, 37 esetben tűznél, 85 alkalommal műszaki mentést igénylő balesetnél avatkoztak be, 47 jelzés pedig téves volt - közölte az Országos Katasztrófavédelmi Főigazgatóság szóvivője az MTI-vel.",
+      "cim": "Szombaton is volt dolguk a tűzoltóknak országszerte",
+      "lead": "Országszerte 181 helyszínre riasztották a tűzoltókat karácsony másnapján: 39 esetben tűzhöz, 77 alkalommal műszaki mentést igénylő helyzethez vonultak ki, 63 riasztás téves volt, két esetben pedig szándékosan megtévesztő jelzést adtak le - közölte az Országos Katasztrófavédelmi Főigazgatóság szóvivője vasárnap az…",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "169 helyszínre riasztották a tűzoltókat karácsony első napján",
-          "url": "https://www.portfolio.hu/gazdasag/20261226/169-helyszinre-riasztottak-a-tuzoltokat-karacsony-elso-napjan-885695"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Beszorult fejű kisgyerek miatt is riasztották a tűzoltókat karácsony első napján",
-          "url": "https://hvg.hu/itthon/20261226_katasztrofavedelem-tuzoltok-riasztas-karacsony-elso-napja-beszorult-feju-kisgyerek"
+          "cim": "Szombaton is volt dolguk a tűzoltóknak országszerte",
+          "url": "https://www.portfolio.hu/gazdasag/20261227/szombaton-is-volt-dolguk-a-tuzoltoknak-orszagszerte-885779"
         },
         {
           "nev": "Telex",
-          "cim": "Lépcső alá szorult gyerek, tűzön felejtett olaj – ezekért riasztották a tűzoltókat karácsony első napján",
-          "url": "https://telex.hu/belfold/2026/12/26/okf-katasztrofavedelem-tuzoltok-riasztas-kozlemeny"
+          "cim": "Karácsonykor összesen 536 esethez riasztották a tűzoltókat",
+          "url": "https://telex.hu/belfold/2026/12/27/katasztrofavedelem-riasztas-tuzoltok"
         },
         {
-          "nev": "Magyar Nemzet",
-          "cim": "Van ami nem változik: idén karácsonykor is rengeteg esethez riasztották a tűzoltókat",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/van-ami-nem-valtozik-iden-karacsonykor-is-rengeteg-esethez-riasztottak-a-tuzoltokat?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "444",
-          "cim": "99 embert fogtak el a rendőrök a karácsonyi ünnepek első napján",
-          "url": "https://444.hu/2026/12/25/99-embert-fogtak-el-a-rendorok-a-karacsonyi-unnepek-elso-napjan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "nev": "HVG",
+          "cim": "Karácsony másnapján sem unatkoztak tűzoltók, volt, ahol az adventi koszorú okozott tüzet",
+          "url": "https://hvg.hu/itthon/20261227_tuzoltosag-karacsony-masnap-tuzesetek-balesetek"
         }
       ]
     },
     {
-      "cim": "Lejárt a tűzszünet, Kijevet lövik az oroszok, 286 ezer embert soroz be Putyin - Háborús híreink karácsony másnapján",
-      "lead": "A gyanú szerint egy orosz katonai repülőgép sértette meg Finnország légterét péntek este Porvoo magasságában a Balti-tenger felett. Vlagyimir Putyin elnök rendeletet adott ki, amelynek értelmében 2027-ben 286 ezer embert fognak besorozni az orosz hadseregbe. Oroszország légicsapásokat mért Kijevre röviddel a péntek…",
+      "cim": "Új részletek derültek ki a Lengyelországban lezuhant orosz drónról",
+      "lead": "Sem kémiai, sem radiológiai, sem pirotechnikai veszélyt nem mutattak ki Lengyelországban az orosz drón szombati lezuhanásának helyszínén - jelentette be a lublini kerületi ügyészség vasárnap.",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Lejárt a tűzszünet, Kijevet lövik az oroszok, 286 ezer embert soroz be Putyin - Háborús híreink karácsony másnapján",
-          "url": "https://www.portfolio.hu/global/20261226/lejart-a-tuzszunet-kijevet-lovik-az-oroszok-286-ezer-embert-soroz-be-putyin-haborus-hireink-karacsony-masnapjan-885685"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Alig, hogy lejárt a karácsonyi tűzszünet, Oroszország légicsapásokat mért Kijevre",
-          "url": "https://hvg.hu/vilag/20261226_orosz-ukran-karacsonyi-tuzszunet-vege-tamadasok"
+          "cim": "Új részletek derültek ki a Lengyelországban lezuhant orosz drónról",
+          "url": "https://www.portfolio.hu/global/20261227/uj-reszletek-derultek-ki-a-lengyelorszagban-lezuhant-orosz-dronrol-885787"
         },
         {
           "nev": "444",
-          "cim": "Az ukránok és az oroszok egymást vádolják a karácsonyi tűzszünet megszegésével",
-          "url": "https://444.hu/2026/12/25/az-ukranok-es-az-oroszok-egymast-vadoljak-a-karacsonyi-tuzszunet-megszegesevel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Donald Tusk: Orosz drón sérthette meg ismét a lengyel légteret",
+          "url": "https://444.hu/2026/12/26/donald-tusk-orosz-dron-serthette-meg-ismet-a-lengyel-legteret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Orosz drón repült be a lengyel légtérbe",
+          "url": "https://hvg.hu/vilag/20261226_orosz-dron-repult-be-a-lengyel-legterbe"
         }
       ]
     },
     {
-      "cim": "Akkora a hó Japánban, hogy ezrek maradtak repülőjárat nélkül",
-      "lead": "Intenzív havazás miatt 117 repülőjáratot töröltek Japán nyugati felében. Az intézkedés több ezer utast érint.",
+      "cim": "Feljelentést tett karácsonykor Lannert Judit, mert visszaéltek a nevével",
+      "lead": "Ismertetlenek Lannert Judit nevében, egy gmailes címmel próbáltak rábírni többeket arra, hogy utaljanak pénzt, osszanak meg személyes adatokat.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Feljelentést tett karácsonykor Lannert Judit, mert visszaéltek a nevével",
+          "url": "https://telex.hu/belfold/2026/12/27/lannert-feljelentes-oktatasi-es-gyermekugyi-miniszterium"
+        },
+        {
+          "nev": "444",
+          "cim": "Feljelentést tett Lannert Judit, miután csaló e-mailekben éltek vissza a nevével",
+          "url": "https://444.hu/2026/12/27/feljelentest-tett-lannert-judit-miutan-csalo-e-mailekben-eltek-vissza-a-nevevel?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Feljelentést tett Lannert Judit, mert valaki a nevében küldött ki csaló e-maileket",
+          "url": "https://hvg.hu/itthon/20261227_lannert-judit-csalo-emailek-feljelentes"
+        }
+      ]
+    },
+    {
+      "cim": "A Hezbollah megerősítette, hogy izraeli légicsapás végzett a katonai parancsnokával",
+      "lead": "Abu Issza a Hezbollah katonai erejének újjáépítéséért felelt, két elődjével szintén az izraeli hadsereg végzett.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "A Hezbollah megerősítette, hogy izraeli légicsapás végzett a katonai parancsnokával",
+          "url": "https://telex.hu/kulfold/2026/12/27/hezbollah-megerositette-izraeli-legicsapas-meghalt-katonai-parancsnok"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Izraeli légicsapásban meghalt a Hezbollah katonai parancsnoka",
+          "url": "https://hvg.hu/vilag/20261227_izrael-hezbollah-libanon-legicsapas-bilal-abu-isza-parancsnok"
+        },
+        {
+          "nev": "444",
+          "cim": "Meghalt a Hezbollah vezetője",
+          "url": "https://444.hu/2026/12/27/meghalt-a-hezbollah-vezetoje?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Kilométereken át szembe ment a forgalommal az M6-oson egy ittas sofőr, aki aztán ki sem bírt szállni az autóból",
+      "lead": "Az autó bal első kerékről teljesen hiányzott a gumi, így a férfi már csak a felnin közlekedett. A rendőröknek azt sem tudta megmondani, hol és mikor sérült meg az autója, illetve hol hagyta el a gumit, de arra sem emlékezett, hogyan és hol hajtott fel az autópályára.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Kilométereken át szembe ment a forgalommal az M6-oson egy ittas sofőr, aki aztán ki sem bírt szállni az autóból",
+          "url": "https://telex.hu/belfold/2026/12/27/m6-os-autopalya-forgalommal-szemben"
+        },
+        {
+          "nev": "Index",
+          "cim": "Ittasan, felnin hajtott a forgalommal szemben egy férfi az M6-oson",
+          "url": "https://index.hu/belfold/2026/12/27/m6-autopalya-ittas-vezetes-forgalommal-szemben-dunaszentgyorgy/"
+        }
+      ]
+    },
+    {
+      "cim": "Hihetetlen öngólok szombatja Angliában - videó",
+      "lead": "A Premier League-ban és a harmadosztályban is esett egy-egy meghökkentő találat.",
+      "forrasok": [
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "Hihetetlen öngólok szombatja Angliában - videó",
+          "url": "https://magyarnemzet.hu/sport/2026/12/ongol-anglia-league-one-premier-league?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        },
+        {
+          "nev": "444",
+          "cim": "Kár tovább próbálkozni, Angliában megszületett minden idők öngólja",
+          "url": "https://444.hu/2026/12/27/kar-tovabb-probalkozni-angliaban-megszuletett-minden-idok-ongolja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Magyar Péter egyhetes szabadságra megy, szeretne a térerőtől is távol lenni",
+      "lead": "Azt írta, Ausztriába utazik két fiával. „Igyekszem néha olyan magasra eljutni, ahol már nincs térerő” – jegyezte meg.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Magyar Péter egyhetes szabadságra megy, szeretne a térerőtől is távol lenni",
+          "url": "https://telex.hu/belfold/2026/12/27/magyar-peter-egyhetes-szabadsagra-megy-szeretne-a-tererotol-is-tavol-lenni"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Magyar Péter Ausztriában tölti a szilvesztert",
+          "url": "https://hvg.hu/elet/20261227_magyar-peter-ausztria-utazas-sieles"
+        }
+      ]
+    },
+    {
+      "cim": "Legalább 31 rendőr megsérült Netanjahu támogatóinak tüntetésén Tel-Avivban",
+      "lead": "Mintegy száz embert vettek őrizetbe, Netanjahu szerint addig folytatódnak a tiltakozások, amíg meg nem bukik az új izraeli kormány.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Legalább 31 rendőr megsérült Netanjahu támogatóinak tüntetésén Tel-Avivban",
+          "url": "https://telex.hu/kulfold/2026/12/27/rendor-megserult-netanjahu-tamogato-tuntetes-tel-aviv"
+        },
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "Zavargások Tel-Avivban: lovas rendőrökkel oszlatták Netanjahu híveit, 13-an megsérültek",
+          "url": "https://magyarnemzet.hu/kulfold/2026/12/zavargasok-tel-avivban-netanjahu-tuntetes-eisenkot?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        }
+      ]
+    },
+    {
+      "cim": "A valódi demokráciától idegen a tiszás önkényuralom",
+      "lead": "Az igazságügyi miniszter nem az igazságot védelmezi, amikor bírálja a Fidesz listáját, és szó nélkül hagyja a tiszás miniszterelnök által támogatott, politikai célzatú törvénytelenségeket.",
+      "forrasok": [
+        {
+          "nev": "Magyar Nemzet",
+          "cim": "A valódi demokráciától idegen a tiszás önkényuralom",
+          "url": "https://magyarnemzet.hu/velemeny/2026/12/a-valodi-demokraciatol-idegen-a-tiszas-onkenyuralom?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        },
+        {
+          "nev": "Index",
+          "cim": "Félreteszi a parlamenti munkát, önkéntesként tért vissza korábbi munkahelyére a tiszás képviselő",
+          "url": "https://index.hu/belfold/2026/12/27/balatincz-peter-ajka-korhaz-onkentes-ugyelet/"
+        }
+      ]
+    },
+    {
+      "cim": "Elképesztő akció Budapesten: mesterlövészt kellett bevetni egy kigyulladt hajó miatt",
+      "lead": "Mesterlövész lőtte ki a gázpalackokat azon a hajón, amely a Duna újpesti szakaszán gyulladt ki szombat este – közölte a katasztrófavédelem szombatról vasárnapra virradó éjjel.",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Akkora a hó Japánban, hogy ezrek maradtak repülőjárat nélkül",
-          "url": "https://www.portfolio.hu/gazdasag/20261226/akkora-a-ho-japanban-hogy-ezrek-maradtak-repulojarat-nelkul-885705"
+          "cim": "Elképesztő akció Budapesten: mesterlövészt kellett bevetni egy kigyulladt hajó miatt",
+          "url": "https://www.portfolio.hu/global/20261227/elkepeszto-akcio-budapesten-mesterloveszt-kellett-bevetni-egy-kigyulladt-hajo-miatt-885757"
+        },
+        {
+          "nev": "444",
+          "cim": "Kigyulladt egy hajó a Dunán, mesterlövészt is bevetettek",
+          "url": "https://444.hu/2026/12/27/kigyulladt-egy-hajo-a-dunan-mesterloveszt-is-bevetettek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Szoboszlai szöglete gólt hozott a Liverpoolnak",
+      "lead": "Kerkez Milossal és a gólpasszt adó Szoboszlai Dominikkal a kezdőcsapatban a Liverpool szombaton 1-1-es döntetlent játszott a Hull City vendégeként az angol labdarúgó-bajnokság 17. fordulójában.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Szoboszlai szöglete gólt hozott a Liverpoolnak",
+          "url": "https://hvg.hu/sport/20261226_szoboszlai-szoglete-golt-hozott-a-liverpoolnak"
         },
         {
           "nev": "Magyar Nemzet",
-          "cim": "Lecsúszott egy repülő a pályáról, százezrek maradtak áram nélkül: tombol a karácsonyi vihar az USA-ban",
-          "url": "https://magyarnemzet.hu/kulfold/2026/12/repulo-baleset-idojaras-usa-vihar-karacsony?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
+          "cim": "Kerkezt és Szoboszlait is alaposan lepontozták, kemény kritikát kaptak a liverpooli magyarok",
+          "url": "https://magyarnemzet.hu/sport/2026/12/liverpool-hull-city-premier-league-ertekelesek?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+        }
+      ]
+    },
+    {
+      "cim": "Finnország ismét légtérsértéssel vádolja Oroszországot, miután lelőttek egy feltehetően orosz rakétát",
+      "lead": "December 23-án egy orosz Kh-101-es cirkálórakténak vélt tárgy lépett a finn légtérbe. A rakéta az ország egyik legfontosabb lőszerraktára irányába tartott.",
+      "forrasok": [
         {
           "nev": "444",
-          "cim": "Karácsonykor több mint 200 ezren maradtak áram nélkül Amerikában, akadozik a közlekedés",
-          "url": "https://444.hu/2026/12/25/karacsonykor-tobb-mint-200-ezren-maradtak-aram-nelkul-amerikaban-akadozik-a-kozlekedes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        }
-      ]
-    },
-    {
-      "cim": "Újabb katonai gép sértette meg Finnország légterét, a gyanú szerint ez is orosz volt",
-      "lead": "Az incidens néhány órával azután történt, hogy a finn államfő egy sajtótájékoztatón az előző, szerdai esetről beszélt.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Újabb katonai gép sértette meg Finnország légterét, a gyanú szerint ez is orosz volt",
-          "url": "https://hvg.hu/vilag/20261226_ujabb-legtersertes-finnorszag-oroszorszag-katonai-repulo"
-        },
-        {
-          "nev": "Index",
-          "cim": "Fokozódik a feszültség, újabb orosz katonai repülő sérthette meg Finnország légterét",
-          "url": "https://index.hu/kulfold/2026/12/26/finnorszag-legtersertes-gyanu.orosz-repulogep-balti-tenger/"
-        }
-      ]
-    },
-    {
-      "cim": "Nevet vált az Etele Plaza, miután megveszi a felét egy izraeli óriás",
-      "lead": "A BIG Shopping Centers nevű társaság a vevő, az új név ezért BIG Fashion Etele lesz.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Nevet vált az Etele Plaza, miután megveszi a felét egy izraeli óriás",
-          "url": "https://hvg.hu/kkv/20261226_etele-plaza-nevvaltas-big-fashion-etele-izraeli-bevasarlas-futureal-big-shopping-centers"
-        },
-        {
-          "nev": "Index",
-          "cim": "Izraeli ingatlanóriás vásárolja meg az egyik legnagyobb budapesti pláza felét, a nevét is megváltoztatják",
-          "url": "https://index.hu/gazdasag/2026/12/26/etele-plaza-big-shopping-centers-izrael-falvasarlas/"
-        }
-      ]
-    },
-    {
-      "cim": "Magyar Péter elárulta, melyik könyveket olvasta a karácsonyi, élő pihizőstreamje alatt",
-      "lead": "Négy kötetet forgatott a lazító miniszterelnök.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Magyar Péter elárulta, melyik könyveket olvasta a karácsonyi, élő pihizőstreamje alatt",
-          "url": "https://hvg.hu/elet/20261226_magyar-peter-karacsonyi-olvasmanyok-konyvek-pihenjunk-egyutt-live-stream"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Magyar Pétert meglepték a karácsonyi élőzését követő indulatok, ezért inkább megosztotta, mit olvasott",
-          "url": "https://telex.hu/zacc/2026/12/26/magyar-peter-konyvek-olvasas-karacsony-elo-kozvetites"
-        }
-      ]
-    },
-    {
-      "cim": "Meghalt a Cápa egyik ikonikus szereplője",
-      "lead": "Ted Grossman olyan legendás filmekben dolgozott, mint az Indiana Jones és az elveszett frigyláda fosztogatói vagy A Keresztapa II.",
-      "forrasok": [
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "Meghalt a Cápa egyik ikonikus szereplője",
-          "url": "https://magyarnemzet.hu/kultura/2026/12/capa-ted-grossman-elhunyt?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "Index",
-          "cim": "Meghalt Ted Grossman, A cápa és az Indiana Jones-filmek kaszkadőre",
-          "url": "https://index.hu/kultur/2026/12/26/ted-grossman-halalhir-kaszkador-a-capa-indiana-jones-steven-spielberg/"
-        }
-      ]
-    },
-    {
-      "cim": "A gödi Samsung-gyárban megégett villanyszerelő egy közösségi oldalon rábukkant a rendőrség által keresett művezetőre",
-      "lead": "A gödi Samsung-gyárban történt súlyos munkahelyi baleset óta több mint négy év telt el, a sérült villanyszerelő még mindig kártérítésre vár.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "A gödi Samsung-gyárban megégett villanyszerelő egy közösségi oldalon rábukkant a rendőrség által keresett művezetőre",
-          "url": "https://hvg.hu/itthon/20261225_god-samsung-gyar-uzemi-baleset-muvezeto-karterites"
-        },
-        {
-          "nev": "Index",
-          "cim": "A gödi Samsung-gyárban megégett villanyszerelő a közösségi médiában rábukkant a hatóság által keresett művezetőre",
-          "url": "https://index.hu/belfold/2026/12/26/god-aramutes-samsung-gyar-karterites-muvezeto-buntetoeljaras-kozossegi-media/"
-        }
-      ]
-    },
-    {
-      "cim": "Hegedűs Zsolt pontosított a Bajcsy-Zsilinszky Kórházban meghalt nő ügyében, és közölte, súlyos szakmai hibákra utalnak az előzetes vizsgálatok",
-      "lead": "A tárcavezető a kamerafelvételekről és az előzetes vizsgálatok eredményeiről is beszámolt, miután egyeztetett az elhunyt nő férjével.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Hegedűs Zsolt pontosított a Bajcsy-Zsilinszky Kórházban meghalt nő ügyében, és közölte, súlyos szakmai hibákra utalnak az előzetes vizsgálatok",
-          "url": "https://hvg.hu/itthon/20261225_bajcsy-zsilinszky-korhaz-elhunyt-beteg-vizsgalat-hegedus-zsolt"
+          "cim": "Finnország ismét légtérsértéssel vádolja Oroszországot, miután lelőttek egy feltehetően orosz rakétát",
+          "url": "https://444.hu/2026/12/26/finnorszag-ismet-legtersertessel-vadolja-oroszorszagot-miutan-lelottek-egy-feltehetoen-orosz-raketat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         },
         {
           "nev": "Magyar Nemzet",
-          "cim": "Hegedűs Zsolt közölte az előzetes szakmai vizsgálatok eredményét: ez vezetett a háromgyerekes édesanya halálához",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/hegedus-zsolt-kozolte-az-elozetes-szakmai-vizsgalatok-eredmenyet-ez-vezetett-a-haromgyerekes-edesanya-halalahoz?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        }
-      ]
-    },
-    {
-      "cim": "Bóka János: A Fidesz frakciója egyre jobban néz ki",
-      "lead": "Szerinte 2027 az ő évük lesz – röviden értékelt a frakcióvezető.",
-      "forrasok": [
-        {
-          "nev": "Telex",
-          "cim": "Bóka János: A Fidesz frakciója egyre jobban néz ki",
-          "url": "https://telex.hu/belfold/2026/12/26/boka-janos-2027-fidesz-igazsag-eve"
-        },
-        {
-          "nev": "444",
-          "cim": "🎄 Bóka János: Megvagyunk, itt vagyunk, és a Fidesz-frakció egyre jobban néz ki",
-          "url": "https://444.hu/2026/12/26/boka-janos-megvagyunk-itt-vagyunk-es-a-fidesz-frakcio-egyre-jobban-nez-ki?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        }
-      ]
-    },
-    {
-      "cim": "Az USA Európai Parancsnoksága szerint az orosz–ukrán tűzszünet nagyobb csapások nélkül ért véget",
-      "lead": "A két háborúban álló fél szerint ugyanakkor több mint 3500-szor sértették meg a tűzszünetet két nap alatt.",
-      "forrasok": [
-        {
-          "nev": "Telex",
-          "cim": "Az USA Európai Parancsnoksága szerint az orosz–ukrán tűzszünet nagyobb csapások nélkül ért véget",
-          "url": "https://telex.hu/kulfold/2026/12/25/orosz-ukran-tuzszunet-nagyobb-csapasok-nelkul"
-        },
-        {
-          "nev": "444",
-          "cim": "Vége a tűzszünetnek, Kijev jelentős része víz nélkül marad az orosz támadás után",
-          "url": "https://444.hu/2026/12/26/vege-a-tuzszunetnek-kijev-jelentos-resze-viz-nelkul-marad-az-orosz-tamadas-utan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        }
-      ]
-    },
-    {
-      "cim": "„Ébredjünk fel!” – XIV. Leó pápa a mesterséges intelligencia korának ellentmondásaira is rámutatott",
-      "lead": "Az egyházfő karácsonyi üzenetében az emberiesség és a lelkiismeret fontosságára hívta fel a figyelmet.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "„Ébredjünk fel!” – XIV. Leó pápa a mesterséges intelligencia korának ellentmondásaira is rámutatott",
-          "url": "https://hvg.hu/vilag/20261225_ebredjunk-fel-xiv-leo-papa-a-mesterseges-intelligencia-koranak-ellentmondasaira-is-ramutatott"
-        },
-        {
-          "nev": "444",
-          "cim": "A mesterséges intelligencia „lelkiismeretünk felébredését követeli” Leó pápa szerint",
-          "url": "https://444.hu/2026/12/25/a-mesterseges-intelligencia-lelkiismeretunk-felebredeset-koveteli-leo-papa-szerint?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Akár atomtöltetet is hordozhat: ezt kell tudni a Finnországban lelőtt orosz rakétáról",
+          "url": "https://magyarnemzet.hu/kulfold/2026/12/orosz-raketa-atom-finnorszag-haboru-nato?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
         }
       ]
     }
   ],
   "nemzetkozi": [
     {
-      "cim": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-      "lead": "First of three truces over holiday period largely holds but Moscow rejects calls for extension A truce between Russia and Ukraine ended on Friday evening without reports of major strikes, although both sides accused each other of violating the ceasefire. Russia rejected Ukrainian and European calls for the truce to be…",
+      "cim": "Hezbollah says top commander killed in Israeli strike near Beirut",
+      "lead": "Abu Issa killed in first such strike on a senior Hezbollah figure under Israel’s new leadership The Israeli military killed Hezbollah’s military ⁠commander south of Beirut, the Iran-backed militant group said on Sunday, the first such strike on a senior Hezbollah figure under Israel’s new leadership. Saturday’s…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
-          "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+          "cim": "Hezbollah says top commander killed in Israeli strike near Beirut",
+          "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
         },
         {
-          "nev": "BBC",
-          "cim": "Russia resumes strikes across Ukraine after ceasefire ends",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          "nev": "Deutsche Welle",
+          "cim": "Israel hits east Lebanon after strike kills Hezbollah leader",
+          "url": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-world-4025-rdf"
         },
         {
           "nev": "New York Times",
-          "cim": "Russia Hammers Kyiv Minutes After Cease-Fire Ends",
-          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+          "cim": "What to Know About the Anti-Government Protests in Israel",
+          "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Hezbollah's top military commander killed in Israeli air strike",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "Israeli strike kills Hezbollah’s chief of staff near Beirut",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-      "lead": "Army says it killed more than 200 of jihadist group’s fighters in clash in Lake Chad area An attack by Boko Haram militants on a Chadian military patrol killed 56 soldiers and wounded 145 in the Lake Chad region, the country’s army said late Friday, a day after the clash. The heavy toll comes amid a resurgence of…",
+      "cim": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+      "lead": "Crowds in Tel Aviv lit fireworks and threw metal barricades at mounted police on Saturday night, after speech by former leader Benjamin Netanyahu Israel’s national security minister, Yair Golan, will ​hold an emergency meeting with ‌the country’s new prime minister, Gadi Eisenkot, on Sunday, after a night of violent…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-          "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+          "cim": "Israeli minister to hold emergency meeting with PM after latest night of violent protests",
+          "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
         },
         {
-          "nev": "BBC",
-          "cim": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+          "nev": "Deutsche Welle",
+          "cim": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+          "url": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-world-4025-rdf"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "Chad says 56 soldiers killed in Boko Haram attack",
-          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
+          "cim": "Clashes erupt at anti-government protests in Israel",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "At least 14 die in retirement home fire in Brazil",
-      "lead": "Christmas Day blaze that injured eight others under investigation by local authorities At least 14 people were killed and eight injured in a fire at a retirement home in southern Brazil on Friday, a local government official said. The Santa Catarina military fire department said it responded to the Christmas Day fire…",
+      "cim": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+      "lead": "Hasina will attempt to enter Bangladesh on Monday, her Awami League party says, after living in exile in India since fleeing mass uprising in 2024 Ousted Bangladesh prime minister Sheikh Hasina faces immediate arrest if she returns from exile in India, the country’s chief prosecutor warned on Sunday, a day before her…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "At least 14 die in retirement home fire in Brazil",
-          "url": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"
+          "cim": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+          "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "At least 14 people killed in retirement home fire in southern Brazil",
-          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+          "cim": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+          "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss"
         },
         {
           "nev": "BBC",
-          "cim": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "cim": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+      "lead": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+      "forrasok": [
+        {
+          "nev": "Al Jazeera",
+          "cim": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss"
+        },
+        {
+          "nev": "BBC",
+          "cim": "At least 14 elderly people killed in retirement home fire in Brazil",
           "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-      "lead": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
+      "cim": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+      "lead": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities said. The spokesperson for the…",
       "forrasok": [
         {
-          "nev": "Deutsche Welle",
-          "cim": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf"
+          "nev": "The Guardian",
+          "cim": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+          "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
         },
         {
-          "nev": "Al Jazeera",
-          "cim": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
+          "nev": "New York Times",
+          "cim": "In Yemen, an Ancient Port City Girds for War",
+          "url": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html"
         }
       ]
     },
     {
-      "cim": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-      "lead": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+      "cim": "Russians snap up new homes built on Ukraine 'graveyard'",
+      "lead": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
       "forrasok": [
         {
           "nev": "Deutsche Welle",
-          "cim": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-          "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-world-4025-rdf"
+          "cim": "Russians snap up new homes built on Ukraine 'graveyard'",
+          "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf"
         },
         {
-          "nev": "Al Jazeera",
-          "cim": "What’s happening along the Sudan-Ethiopia border?",
-          "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
+          "nev": "New York Times",
+          "cim": "How Ukraine Is Fighting Russia Around the World",
+          "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html"
         }
       ]
     },
     {
-      "cim": "Why are tensions high between the US and Cuba right now?",
-      "lead": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "cim": "Serbia votes for president in shadow of factory blasts",
+      "lead": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+      "forrasok": [
+        {
+          "nev": "Deutsche Welle",
+          "cim": "Serbia votes for president in shadow of factory blasts",
+          "url": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "lead": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
       "forrasok": [
         {
           "nev": "BBC",
-          "cim": "Why are tensions high between the US and Cuba right now?",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+          "cim": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+          "cim": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Potent US Christmas storm knocks out power and disrupts travel",
-      "lead": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the country, after a potent…",
+      "cim": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "lead": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
       "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Potent US Christmas storm knocks out power and disrupts travel",
-          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
-        },
         {
           "nev": "BBC",
-          "cim": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+          "cim": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-      "lead": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators directed their…",
+      "cim": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+      "lead": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to extend a Christmas truce that had led to a…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-          "url": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio"
+          "cim": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
         }
       ]
     },
     {
-      "cim": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-      "lead": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary flooding and pounding waves to California. Its effects will spread across the rest of the US in 2027, which…",
+      "cim": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+      "lead": "PM working on ‘diplomatic implications’ of Axel’s arrival for Larry, Downing Street’s chief mouser and ‘national treasure’ Andy Burnham’s new year resolution to bring his dog, Axel, to live on Downing Street has prompted concern inside government over how the new arrival might affect its most popular resident: Larry…",
       "forrasok": [
         {
           "nev": "The Guardian",
-          "cim": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
-          "url": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis"
+          "cim": "Cat-astrophe at No 10? Burnham’s pet dog plan gives staff paws for thought",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/27/larry-cat-andy-burnham-no-10"
         }
       ]
     },
     {
-      "cim": "Best of 2026, Canada Edition",
-      "lead": "A look at the Canadians who popped up in The New York Times’s “best of the year” lists.",
+      "cim": "Cuba approves homegrown Alzheimer’s drug",
+      "lead": "NeuralCIM is approved as health system struggles under US fuel blockade.",
       "forrasok": [
         {
-          "nev": "New York Times",
-          "cim": "Best of 2026, Canada Edition",
-          "url": "https://www.nytimes.com/2026/12/26/world/canada/best-of-2026-canada-edition.html"
-        }
-      ]
-    },
-    {
-      "cim": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-      "lead": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
-      "forrasok": [
-        {
-          "nev": "New York Times",
-          "cim": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
-          "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html"
-        }
-      ]
-    },
-    {
-      "cim": "Congo: Ebola outbreak death toll tops 7,000",
-      "lead": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
-      "forrasok": [
-        {
-          "nev": "Deutsche Welle",
-          "cim": "Congo: Ebola outbreak death toll tops 7,000",
-          "url": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
+          "nev": "Al Jazeera",
+          "cim": "Cuba approves homegrown Alzheimer’s drug",
+          "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss"
         }
       ]
     }
