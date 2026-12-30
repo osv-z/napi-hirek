@@ -1,256 +1,259 @@
 {
-  "datum": "2026-12-29",
-  "generalva": "2026-12-29T13:51+01:00",
+  "datum": "2026-12-30",
+  "generalva": "2026-12-30T13:01+01:00",
   "hazai": [
     {
-      "cim": "Meningococcus-fertőzés okozhatta a Bajcsy-kórházban elhunyt nő halálát",
-      "lead": "Meningococcus-fertőzést azonosítottak a boncolás során a Bajcsy-Zsilinszky Kórház sürgősségi osztályán elhunyt 47 éves nőnél, ez okozhatta a halálát. Az Országos Népegészségügyi Intézet (ONI) szerint azonban a kórokozó kimutatása önmagában nem tisztázza, megfelelő volt-e a beteg ellátása. A hatósági vizsgálatok…",
+      "cim": "Fokozott jelenléttel készül a rendőrség a szilveszterre",
+      "lead": "Több rendőrre a belvárosi területeken és ott kell számítani, ahol nagyobb tömeg kialakulása esélyes.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Fokozott jelenléttel készül a rendőrség a szilveszterre",
+          "url": "https://telex.hu/belfold/2026/12/30/rendorseg-szilveszter-megerositett-jelenlet"
+        },
+        {
+          "nev": "Index",
+          "cim": "Több mint kétszáz rendőrrel erősítik meg a budapesti közterületi szolgálatot szilveszterkor",
+          "url": "https://index.hu/belfold/2026/12/30/megerositett-rendori-jelenlet-budapest-szilveszter-ujev-brfk/"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Kétszáz fős többletlétszámmal készül a szilveszterre a rendőrség Budapesten",
+          "url": "https://hvg.hu/itthon/20261230_rendorseg-szilveszter-budapest-megerositett-jelenlet-200-rendor"
+        }
+      ]
+    },
+    {
+      "cim": "Újra kerítéssel zárták el a Balaton-partot Siófokon, hiába bontotta le a polgármester",
+      "lead": "A partszakaszon kamerával megfigyelt magánterületre figyelmeztető táblák jelentek meg, így a gyalogosok megint nem tudják szabadon használni a sétány egy részét.",
+      "forrasok": [
+        {
+          "nev": "HVG",
+          "cim": "Újra kerítéssel zárták el a Balaton-partot Siófokon, hiába bontotta le a polgármester",
+          "url": "https://hvg.hu/gazdasag/20261230_balaton-part-siofok-kerites-polgarmester-lengyel-robert-flex"
+        },
+        {
+          "nev": "444",
+          "cim": "Hiába flexelt a polgármester, megint elkerítették a Balaton-partot Siófokon",
+          "url": "https://444.hu/2026/12/29/hiaba-flexelt-a-polgarmester-megint-elkeritettek-a-balaton-partot-siofokon?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        }
+      ]
+    },
+    {
+      "cim": "Edzőváltás lesz a Fradinál, rivális klubtól érkezik az új tréner",
+      "lead": "A szakembert erős érzelmi szálak kötik a Népligethez.",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "Edzőváltás lesz a Fradinál, rivális klubtól érkezik az új tréner",
+          "url": "https://index.hu/sport/kezilabda/2026/12/30/szilagyi-zoltan-ferencvaros-fradi-debrecen-edzovaltas/"
+        },
+        {
+          "nev": "Telex",
+          "cim": "A DVSC-ből érkezik a Fradi női kézilabdacsapatának új edzője",
+          "url": "https://telex.hu/sport/2026/12/30/szilagyi-zoltan-dvsc-fradi-noi-kezilabdacsapatanak-uj-edzoje"
+        }
+      ]
+    },
+    {
+      "cim": "Fontos szerződést írt alá a MÁV: svájci vonatokat szerez be a kormány",
+      "lead": "Aláírta a MÁV és a Stadler azt a szerződést, amelynek keretében 93 darab használt, alacsony padlós svájci motorvonat érkezik a vidéki nagyvárosok elővárosi vonalaira – közölte Facebook-bejegyzésében Vitézy Dávid közlekedési és beruházási miniszter .",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Meningococcus-fertőzés okozhatta a Bajcsy-kórházban elhunyt nő halálát",
-          "url": "https://www.portfolio.hu/gazdasag/20261229/meningococcus-fertozes-okozhatta-a-bajcsy-korhazban-elhunyt-no-halalat-886087"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Kiderült, mi okozhatta a Bajcsy-Zsilinszky Kórházban elhunyt nő halálát",
-          "url": "https://hvg.hu/itthon/20261229_bajcsy-zsilinszky-korhaz-elhunyt-no-bakterium-fertozes"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Meningococcus-fertőzés okozhatta a 47 éves nő halálát a Bajcsy-Zsilinszky Kórházban",
-          "url": "https://telex.hu/belfold/2026/12/29/bajcsy-zsilinszky-korhaz-fertozes-meningococus-tajekoztatas"
-        },
-        {
-          "nev": "444",
-          "cim": "ONI: Meningococcus-fertőzés okozhatta a Bajcsy-Zsilinszky Kórházban meghalt 47 éves nő halálát",
-          "url": "https://444.hu/2026/12/29/oni-meningococcus-fertozes-okozhatta-a-bajcsy-zsilinszky-korhazban-meghalt-47-eves-no-halalat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        },
-        {
-          "nev": "Magyar Nemzet",
-          "cim": "Meningococcus-fertőzést mutattak ki a Bajcsyban elhunyt háromgyermekes édesanyánál",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/meningococcus-fertozest-mutattak-ki-a-bajcsyban-elhunyt-haromgyermekes-edesanyanal?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "cim": "Fontos szerződést írt alá a MÁV: svájci vonatokat szerez be a kormány",
+          "url": "https://www.portfolio.hu/gazdasag/20261230/fontos-szerzodest-irt-ala-a-mav-svajci-vonatokat-szerez-be-a-kormany-886275"
         },
         {
           "nev": "Index",
-          "cim": "Kiderült, mi okozhatta a Bajcsy-Zsilinszky Kórházban elhunyt nő halálát",
-          "url": "https://index.hu/belfold/2026/12/29/bajcsy-zsilinszky-korhaz-orszagos-nepegeszsegugyi-intezet-vizsgalat-meningococcus-fertozes/"
+          "cim": "Aláírták a szerződést, 93 svájci motorvonat érkezik a MÁV-hoz",
+          "url": "https://index.hu/belfold/2026/12/30/vitezy-david-mav-vonat-svajc-debrecen-magyarorszag-szeged-tisza-kozlekedes/"
         }
       ]
     },
     {
-      "cim": "Példátlanul durva külföldi beavatkozás gyanúja: Brüsszel a választások előtt titkos egyeztetéseket folytathatott Magyar Péterékkel",
-      "lead": "Sajtóértesülések szerint az Európai Bizottság már jóval az áprilisi országgyűlési választások előtt informális egyeztetéseket folytatott a Tisza párt tisztségviselőivel.",
+      "cim": "Bóka János szerint 2027 az igazság éve lesz, és ez jól jön a Fidesznek is",
+      "lead": "A Fidesz frakcióvezetője szerint a jövő év legfontosabb politikai feladata „a Tisza Párt által elkövetett hazugságok” leleplezése lesz.",
       "forrasok": [
         {
-          "nev": "Magyar Nemzet",
-          "cim": "Példátlanul durva külföldi beavatkozás gyanúja: Brüsszel a választások előtt titkos egyeztetéseket folytathatott Magyar Péterékkel",
-          "url": "https://magyarnemzet.hu/kulfold/2026/12/peldatlanul-durva-kulfoldi-beavatkozas-brusszel?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
           "nev": "HVG",
-          "cim": "Az Európai Bizottsághoz fordul a Fidesz, miután az Euronews arról írt, Magyarék már a választások előtt Von der Leyennel egyeztettek",
-          "url": "https://hvg.hu/itthon/20261229_europai-bizottsag-ursula-von-der-leyen-magyar-peter-tisza-part-egyeztetes-valasztasok-elott-fidesz-kdnp-level"
-        },
-        {
-          "nev": "444",
-          "cim": "Az Alkotmánybírósághoz fordult a Fidesz és a KDNP a vagyonadó miatt",
-          "url": "https://444.hu/2026/12/28/az-alkotmanybirosaghoz-fordult-a-fidesz-es-a-kdnp-a-vagyonado-miatt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
-        },
-        {
-          "nev": "Index",
-          "cim": "Az Európai Bizottsághoz fordul a Fidesz a Tisza választások előtti brüsszeli egyeztetései miatt",
-          "url": "https://index.hu/belfold/2026/12/29/europai-bizottsag-tisza-part-ursula-von-der-leyen-titkos-egyeztetesek/"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Az Európai Bizottsághoz fordul írásban a Fidesz, mert a Euronews arról írt, Magyar Péterék a választás előtt egyeztettek von der Leyennel",
-          "url": "https://telex.hu/kulfold/2026/12/29/ursula-von-der-leyen-magyar-peter-eurpai-bizottsag-fidesz-kdnp"
-        }
-      ]
-    },
-    {
-      "cim": "Krekó Péter lesz a közmédia új tényellenőrző szerkesztőségének vezetője",
-      "lead": "Az ismert politológus-szociálpszichológus által vezetett szerkesztőség feladata lesz az álhírek leleplezése, illetve utánajárnak annak is, hogy miért tolta az orosz propagandát a közmédia a választások előtt.",
-      "forrasok": [
-        {
-          "nev": "Telex",
-          "cim": "Krekó Péter lesz a közmédia új tényellenőrző szerkesztőségének vezetője",
-          "url": "https://telex.hu/belfold/2026/12/29/kozmedia-kreko-peter-kert-attila-tenyellenorzo-szerkesztoseg"
-        },
-        {
-          "nev": "444",
-          "cim": "Krekó Péter vezeti a közmédia új tényellenőrző szerkesztőségét",
-          "url": "https://444.hu/2026/12/29/kreko-peter-vezeti-a-kozmedia-uj-tenyellenorzo-szerkesztoseget?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Bóka János szerint 2027 az igazság éve lesz, és ez jól jön a Fidesznek is",
+          "url": "https://hvg.hu/itthon/20261230_boka-janos-fidesz-igazsag-eve-2027"
         },
         {
           "nev": "Magyar Nemzet",
-          "cim": "Az Orbán-kormány éles bírálójára, Krekó Péterre bízzák a közmédia tényellenőrzését",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/kreko-peter-political-capital-kozmedia-tenyellenorzes?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "Index",
-          "cim": "Krekó Péter vezeti a közmédia új tényellenőrző szerkesztőségét",
-          "url": "https://index.hu/belfold/2026/12/29/kozmedia-kert-attila-kreko-peter-tenyellenorzes/"
+          "cim": "Bóka János: A hazugságokat le kell leplezni, az igazságot meg kell mutatni",
+          "url": "https://magyarnemzet.hu/belfold/2026/12/boka-janos-a-hazugsagokat-le-kell-leplezni-az-igazsagot-meg-kell-mutatni?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
         }
       ]
     },
     {
-      "cim": "Újraindul a nyomozás Gattyán György cégcsoportjának adóügyében",
-      "lead": "Hatályon kívül helyezte a Legfőbb Ügyészség a Gattyán György érdekeltségeit érintő költségvetési csalási ügyben a nyomozást megszüntető határozatot. A HVG szerint azért folytatják az eljárást, mert nem derítették fel kellő mértékben a tényállást.",
+      "cim": "Páros lábbal szálltak bele Trumpba: esze ágában sincs Kuba felszabadítása, csak nagyfiúnak akarta érezni magát",
+      "lead": "Élesen bírálta a Kubát ért amerikai katonai csapást Jim Himes demokrata párti képviselő, aki az X közösségi oldalon fejtette ki álláspontját a kongresszusi vezetők zárt körű nemzetbiztonsági eligazítását követően.",
       "forrasok": [
         {
           "nev": "Portfolio",
-          "cim": "Újraindul a nyomozás Gattyán György cégcsoportjának adóügyében",
-          "url": "https://www.portfolio.hu/gazdasag/20261229/ujraindul-a-nyomozas-gattyan-gyorgy-cegcsoportjanak-adougyeben-886089"
-        },
-        {
-          "nev": "HVG",
-          "cim": "A Legfőbb Ügyészség újraindította a nyomozást a Gattyán György elleni adóügyben",
-          "url": "https://hvg.hu/gazdasag/20261229_gattyan-gyorgy-docler-livejasmin-nyomozas-adocsalas-nav-tiszolczi-lajos-megoldas-mozgalom"
-        },
-        {
-          "nev": "Telex",
-          "cim": "Újraindította a nyomozást a Legfőbb Ügyészség Gattyán György cégének adócsalási ügyében",
-          "url": "https://telex.hu/gazdasag/2026/12/29/legfobb-ugyeszseg-adocsalas-ugy-nyomozas-ujrainditas-gattyan-gyorgy"
-        }
-      ]
-    },
-    {
-      "cim": "Juhász Hajnalka váltja Rétvári Bencét a KDNP frakciójának élén",
-      "lead": "Rétvári a pártelnökké választása után lemondott a frakcióvezetésről, ezért új vezetőt kellett választani.",
-      "forrasok": [
-        {
-          "nev": "444",
-          "cim": "Juhász Hajnalka váltja Rétvári Bencét a KDNP frakciójának élén",
-          "url": "https://444.hu/2026/12/29/juhasz-hajnalka-valtja-retvari-bencet-a-kdnp-frakciojanak-elen?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Páros lábbal szálltak bele Trumpba: esze ágában sincs Kuba felszabadítása, csak nagyfiúnak akarta érezni magát",
+          "url": "https://www.portfolio.hu/global/20261230/paros-labbal-szalltak-bele-trumpba-esze-agaban-sincs-kuba-felszabaditasa-csak-nagyfiunak-akarta-erezni-magat-886279"
         },
         {
           "nev": "Magyar Nemzet",
-          "cim": "A KDNP történelmet írt: Juhász Hajnalka a KDNP első női frakcióvezetője + videó",
-          "url": "https://magyarnemzet.hu/belfold/2026/12/juhasz-hajnalka-kdnp-frakcio-vezeto-januar-1?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
-        },
-        {
-          "nev": "Index",
-          "cim": "Megválasztották a KDNP első női frakcióvezetőjét",
-          "url": "https://index.hu/belfold/2026/12/29/kdnp-juhasz-hajnalka-frakciovezeto-retvari-bence-orszaggyules-parlament/"
+          "cim": "Trump nem áll meg: a bombázás után Kuba felszabadításáról és a folytatásról beszél",
+          "url": "https://magyarnemzet.hu/kulfold/2026/12/trump-kuba-havanna-elnok-usa?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
         }
       ]
     },
     {
-      "cim": "Tisza-kormány: nem fogadták el a végrehajtási jelentést, 27 kritikus állapotú hidat újítanának fel",
-      "lead": "Nem fogadta el a végrehajtási visszaéléseket feltáró parlamenti vizsgálóbizottság Toroczkai László jelentéstervezetét, a testület tiszás tagjai a végrehajtói kar megszüntetését, bérplafont és alacsonyabb díjakat javasoltak. Újraindul a nyomozás Gattyán György cégcsoportjának adóügyében, Vitézy Dávid 27 kritikus…",
-      "forrasok": [
-        {
-          "nev": "Portfolio",
-          "cim": "Tisza-kormány: nem fogadták el a végrehajtási jelentést, 27 kritikus állapotú hidat újítanának fel",
-          "url": "https://www.portfolio.hu/gazdasag/20261229/tisza-kormany-nem-fogadtak-el-a-vegrehajtasi-jelentest-27-kritikus-allapotu-hidat-ujitananak-fel-886051"
-        },
-        {
-          "nev": "Telex",
-          "cim": "A végrehajtási vizsgálóbizottság nem szavazta meg a saját munkáját lezáró jelentést",
-          "url": "https://telex.hu/belfold/2026/12/29/vegrehajtasi-visszaeleseket-feltaro-vizsgalobizottsag-zaro-ules-toroczkai"
-        }
-      ]
-    },
-    {
-      "cim": "Eredménytelen lett az NKE rektori pályázata, új eljárást jelentett be Lannert Judit",
-      "lead": "Bár az egyetem szenátusa támogatta az egyetlen versenyben maradt jelöltet, eredménytelenné nyilvánították a Nemzeti Közszolgálati Egyetem rektori pályázatát – jelentette be keddi Facebook-bejegyzésében Lannert Judit oktatási és gyermekügyi miniszter. A tárcavezető a tényleges verseny hiányával indokolta a döntést, az…",
-      "forrasok": [
-        {
-          "nev": "Portfolio",
-          "cim": "Eredménytelen lett az NKE rektori pályázata, új eljárást jelentett be Lannert Judit",
-          "url": "https://www.portfolio.hu/gazdasag/20261229/eredmenytelen-lett-az-nke-rektori-palyazata-uj-eljarast-jelentett-be-lannert-judit-886103"
-        },
-        {
-          "nev": "HVG",
-          "cim": "Lannert Judit érvénytelenítette az NKE rektori pályázatát",
-          "url": "https://hvg.hu/itthon/20261229_lannert-judit-nemzeti-kozszolgalati-egyetem-rektor-palyazat-ervenytelen-kis-norbert"
-        }
-      ]
-    },
-    {
-      "cim": "Megdöntötte az HBO nézettségi rekordját az új Harry Potter-sorozat",
-      "lead": "Milliók voltak kíváncsiak a streamingszolgáltató nagy dobására, simán lekörözte a 2022-es Sárkányok házát is.",
+      "cim": "Ejtőernyővel ugrott le a pisai ferde toronyról egy férfi",
+      "lead": "Landolás után nyugodtan összeszedte az ernyőjét, majd gyalog távozott, de a rendőrség még azelőtt megtalálta, hogy elhagyta volna a várost.",
       "forrasok": [
         {
           "nev": "Telex",
-          "cim": "Megdöntötte az HBO nézettségi rekordját az új Harry Potter-sorozat",
-          "url": "https://telex.hu/after/2026/12/29/harry-potter-sorozat-hbo-nezettseg-rekord"
-        },
-        {
-          "nev": "Index",
-          "cim": "Minden rekordot megdöntött az új Harry Potter-sorozat",
-          "url": "https://index.hu/kultur/2026/12/29/harry-potter-sorozat-hbo-bor-szin-adaptacio-nyereseg-nezok/"
-        }
-      ]
-    },
-    {
-      "cim": "Az Egyesült Királyság nem támogatja a Kuba elleni katonai fellépést",
-      "lead": "A brit külügyminiszter szerint országának régóta fennálló nézeteltérése van Washingtonnal a Kubát érintő kérdésekben, és a nemzetközi jog szempontjából nem látja igazoltnak a hétfői bombázást.",
-      "forrasok": [
-        {
-          "nev": "Telex",
-          "cim": "Az Egyesült Királyság nem támogatja a Kuba elleni katonai fellépést",
-          "url": "https://telex.hu/kulfold/2026/12/29/nagy-britannia-nem-tudja-tamogatni-a-kuba-elleni-katonai-fellepest"
-        },
-        {
-          "nev": "Index",
-          "cim": "Donald Trump bejelentette, mi következik a Kuba elleni katonai csapás után",
-          "url": "https://index.hu/kulfold/2026/12/29/donald-trump-egyesult-allamok-targyalas-kuba-tamadas/"
-        }
-      ]
-    },
-    {
-      "cim": "Meglepetés a darts-vb-n: elképesztő fordítással ejtették ki a tavalyi döntőst",
-      "lead": "Borbély András után a tavalyi döntős Van Veent is legyőzte Daryl Gurney.",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Meglepetés a darts-vb-n: elképesztő fordítással ejtették ki a tavalyi döntőst",
-          "url": "https://hvg.hu/sport/20261229_darts-vb-daryl-gurney-gian-van-veen-meglepetes"
-        },
-        {
-          "nev": "Index",
-          "cim": "Leblokkolt a tavalyi finalista, hatalmas fordítás a dartsvilágbajnokságon",
-          "url": "https://index.hu/sport/2026/12/29/pdc-darts-vilagbajnoksag-december-28.-gian-van-veen-daryl-gurney-video/"
-        }
-      ]
-    },
-    {
-      "cim": "Times-kommentár: Trump kubai akciója ürügy Kínának és Oroszországnak igazolni Tajvan blokádját, illetve az Ukrajna elleni támadást",
-      "lead": "Akár véletlen, akár szándékos volt, hogy egy orosz rakéta Finnországban landolt, a Nyugat nem hagyhatja válasz nélkül. Megalapozatlan azt mondani, hogy a diákok győzelmével Szerbia a jó oldalra állt. Korai temetni az európai baloldalt, mert még nem számolták ki, és van esély a megújulására. Témák és vélemények a…",
-      "forrasok": [
-        {
-          "nev": "HVG",
-          "cim": "Times-kommentár: Trump kubai akciója ürügy Kínának és Oroszországnak igazolni Tajvan blokádját, illetve az Ukrajna elleni támadást",
-          "url": "https://hvg.hu/360/20261229_lapszemle-trump-kuba-kina-oroszorszag-tajvan-ukrajnai-haboru"
+          "cim": "Ejtőernyővel ugrott le a pisai ferde toronyról egy férfi",
+          "url": "https://telex.hu/kulfold/2026/12/30/pisai-ferde-torony-ejtoernyo-ugras-feljelentes"
         },
         {
           "nev": "444",
-          "cim": "The Economist: Trump kubai légicsapása arcmentő akció lehet",
-          "url": "https://444.hu/2026/12/28/the-economist-trump-kubai-legicsapasa-arcmento-akcio-lehet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Leugrott ejtőernyővel egy férfi a pisai ferde toronyról, letartóztatták",
+          "url": "https://444.hu/2026/12/30/leugrott-ejtoernyovel-egy-ferfi-a-pisai-ferde-toronyrol-letartoztattak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     },
     {
-      "cim": "Putyin a finn elnökkel tárgyalt: elismerte, hogy egy orosz drón hatolt be a finn légtérbe",
-      "lead": "Moszkva megérti „a felelősséget és az incidens súlyosságát” – fogalmazott Vlagyimir Putyin orosz elnök.",
+      "cim": "Közzétette a kormány a készenléti benzinkutak listáját és címeit",
+      "lead": "Vészhelyzet esetén ez a 24 benzinkút biztosítja az ország ellátását.",
       "forrasok": [
         {
-          "nev": "Magyar Nemzet",
-          "cim": "Putyin a finn elnökkel tárgyalt: elismerte, hogy egy orosz drón hatolt be a finn légtérbe",
-          "url": "https://magyarnemzet.hu/kulfold/2026/12/putyin-finn-elnok-orosz-dron?utm_source=hirstart&utm_medium=referral&utm_campaign=hiraggregator"
+          "nev": "HVG",
+          "cim": "Közzétette a kormány a készenléti benzinkutak listáját és címeit",
+          "url": "https://hvg.hu/gazdasag/20261230_kormanyrendelet-keszenleti-benzinkutak-energiaellatasi-zavar"
+        },
+        {
+          "nev": "Index",
+          "cim": "Kijelölte a kormány a készenléti benzinkutakat, itt a teljes lista címekkel",
+          "url": "https://index.hu/gazdasag/2026/12/30/keszenleti-benzinkutak-lista-uzemanyag-tankolas-magyar-kozlony/"
+        }
+      ]
+    },
+    {
+      "cim": "Kármán András pénzügyminiszter: Radikális változást 2027-et követően nem tervezünk az adórendszerben",
+      "lead": "Nem számít arra, hogy az átvilágítás után maradtak csontvázak az állami kiadásokban. A zöldségek áfája pedig egyelőre nem csökken, mert „a jelenlegi költségvetési helyzetben nem lehetséges az összes vállalásunkat már az első évben megvalósítani”.",
+      "forrasok": [
+        {
+          "nev": "444",
+          "cim": "Kármán András pénzügyminiszter: Radikális változást 2027-et követően nem tervezünk az adórendszerben",
+          "url": "https://444.hu/2026/12/30/karman-andras-penzugyminiszter-radikalis-valtozast-2027-et-kovetoen-nem-tervezunk-az-adorendszerben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Így változik az élet 2027 januárjától",
+          "url": "https://hvg.hu/gazdasag/20261230_2027-uj-szabalyok-torvenyek-valtozas-ado-nyugdij-csalad-tamogatas-berek-kozlekedes"
+        }
+      ]
+    },
+    {
+      "cim": "Itt az év utolsó kereskedési napja a magyar tőzsdén - Mi történik a piacokon?",
+      "lead": "Kis csökkenésekkel zárták a keddi kereskedést a vezető amerikai részvényindexek, míg ma reggel Ázsiában többségében jó a hangulat, az európai indexek pedig mérsékelt emelkedésekkel kezdik a napot. Piacmozgató makroadat nem érkezik ma külföldről napközben, a magyar tőzsdén pedig ma van az év utolsó kereskedési napja…",
+      "forrasok": [
+        {
+          "nev": "Portfolio",
+          "cim": "Itt az év utolsó kereskedési napja a magyar tőzsdén - Mi történik a piacokon?",
+          "url": "https://www.portfolio.hu/uzlet/20261230/itt-az-ev-utolso-kereskedesi-napja-a-magyar-tozsden-mi-tortenik-a-piacokon-886197"
+        },
+        {
+          "nev": "Index",
+          "cim": "Medvetámadás történt a magyar–szlovák határnál",
+          "url": "https://index.hu/belfold/2026/12/30/medve-tamadas-magyar-szlovak-hatar-orv-vadaszat/"
+        }
+      ]
+    },
+    {
+      "cim": "Lévai Balázs lesz a közmédia kulturális vezetője, újra sorozatokat gyártanának",
+      "lead": "A Linda és A Tenkes kapitánya nyomába érő sorozatokat vár tőle Kert Attila.",
+      "forrasok": [
+        {
+          "nev": "Index",
+          "cim": "Lévai Balázs lesz a közmédia kulturális vezetője, újra sorozatokat gyártanának",
+          "url": "https://index.hu/belfold/2026/12/30/kozmedia-mtva-magyar-sorozat-levai-balazs-kert-attila/"
+        },
+        {
+          "nev": "HVG",
+          "cim": "Lévai Balázs lesz a közmédia kulturális vezetője",
+          "url": "https://hvg.hu/kultura/20261230_levai-balazs-kozmedia-kulturalis-vezeto-kert-attila-bejelentes"
+        }
+      ]
+    },
+    {
+      "cim": "Kim Dzsongun szerint a Kuba elleni amerikai légicsapás barbár tett volt, de azért kedveli Trumpot",
+      "lead": "Az észak-koreai diktátor szerint a kubai támadással az Egyesült Államok „agresszív és barbár módon” sértette meg egy ország szuverenitását.",
+      "forrasok": [
+        {
+          "nev": "Telex",
+          "cim": "Kim Dzsongun szerint a Kuba elleni amerikai légicsapás barbár tett volt, de azért kedveli Trumpot",
+          "url": "https://telex.hu/kulfold/2026/12/30/kim-dzsongun-eszak-korea-kuba-amerikai-csapas-barbar-tett-baratsag"
         },
         {
           "nev": "444",
-          "cim": "Putyin közölte a finn elnökkel, hogy műszaki hiba miatt hatolt be a finn légtérbe az orosz robotrepülőgép",
-          "url": "https://444.hu/2026/12/28/putyin-kozolte-a-finn-elnokkel-hogy-muszaki-hiba-miatt-hatolt-be-a-finn-legterbe-az-orosz-robotrepulogep?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "cim": "Kim Dzsongun szerint csúnya dolog volt megtámadni Kubát, de ő azért még mindig bírja Trumpot",
+          "url": "https://444.hu/2026/12/30/kim-dzsongun-szerint-csunya-dolog-volt-megtamadni-kubat-de-o-azert-meg-mindig-birja-trumpot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ]
     }
   ],
   "nemzetkozi": [
+    {
+      "cim": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+      "lead": "This blog is now closed. See our full reports: US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Experts and officials question what’s next after Trump’s strikes on Cuba Within hours of Monday’s attack…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Why US strike on Cuba won't play out like its attack on Venezuela",
+          "url": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
+        }
+      ]
+    },
+    {
+      "cim": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+      "lead": "Ms. Lee searched for decades for the son who was taken from her at a convent, one of many such homes where young unwed mothers were separated from their children. Her story inspired a film.",
+      "forrasok": [
+        {
+          "nev": "New York Times",
+          "cim": "Philomena Lee, Who Helped Drive a Reckoning Over Ireland’s Forced Adoptions, Dies at 93",
+          "url": "https://www.nytimes.com/2026/12/30/obituaries/philomena-lee-dead-ireland-adoption.html"
+        },
+        {
+          "nev": "BBC",
+          "cim": "Adoption rights campaigner Philomena Lee dies",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+      "lead": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran US isolated as UN security council members condemn attack on Cuba ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US Spain’s Air…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+          "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+        },
+        {
+          "nev": "New York Times",
+          "cim": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
+        }
+      ]
+    },
     {
       "cim": "Hasina's failed return poses a dilemma for India",
       "lead": "Former Bangladeshi PM Sheikh Hasina's attempted return to her country from India has put New Delhi's calculations under scrutiny, highlighting the challenges of balancing political interests and bilateral ties.",
@@ -261,175 +264,117 @@
           "url": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
         },
         {
-          "nev": "New York Times",
-          "cim": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-          "url": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html"
+          "nev": "Al Jazeera",
+          "cim": "Bangladesh launches security crackdown after Sheikh Hasina’s failed return",
+          "url": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "lead": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+      "forrasok": [
+        {
+          "nev": "BBC",
+          "cim": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "nev": "Al Jazeera",
-          "cim": "What did Sheikh Hasina achieve by a failed attempt to return to Bangladesh?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/what-did-sheikh-hasina-achieve-by-a-failed-attempt-to-return-to-bangladesh?traffic_source=rss"
+          "cim": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+      "lead": "Early screenings cancelled after a costume designer cited the Tibetan spiritual leader as inspiration for a robe worn by Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a…",
+      "forrasok": [
+        {
+          "nev": "The Guardian",
+          "cim": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+          "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
+        },
+        {
+          "nev": "Al Jazeera",
+          "cim": "Dune to show in China after premiere cancelled over Dalai Lama row",
+          "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss"
+        }
+      ]
+    },
+    {
+      "cim": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+      "lead": "The meeting served as a loyalty test after the U.S. attack divided world leaders. Most leaders lavished praise on Mr. Trump. A few spoke out.",
+      "forrasok": [
+        {
+          "nev": "New York Times",
+          "cim": "Trump Hosts Latin American Leaders in Florida a Day After Cuba Strike",
+          "url": "https://www.nytimes.com/2026/12/29/world/americas/cuba-us-strike-trump-latin-american-leaders.html"
         },
         {
           "nev": "BBC",
-          "cim": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+          "cim": "Trump says US talking to Cuba 'on daily basis' after strikes",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet",
-      "lead": "U.S. allies tempered criticism of the Trump administration’s strike even as they questioned its rationale. The U.N. Security Council planned an emergency session on Tuesday to discuss the attack.",
+      "cim": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "lead": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
       "forrasok": [
         {
           "nev": "New York Times",
-          "cim": "Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet",
-          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
-        },
-        {
-          "nev": "Al Jazeera",
-          "cim": "The Cuba attack: A desperate attempt to distract",
-          "url": "https://www.aljazeera.com/opinions/2026/12/29/the-cuba-attack-a-desperate-attempt-to-distract?traffic_source=rss"
+          "cim": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+          "url": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
         },
         {
           "nev": "BBC",
-          "cim": "Why has the US launched an attack on Cuba?",
-          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
+          "cim": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-      "lead": "China and EU among those condemning strikes as violation of international law as Trump leaves door open to further attacks US attack on Cuba – latest updates Cuba’s communist leader vowed never to surrender despite the prospect of more US attacks after president Donald Trump threatened to “go all the way” after his…",
+      "cim": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+      "lead": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
       "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Cuba’s leader says country will not surrender as Trump issues threats after US strike",
-          "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-          "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html"
-        },
         {
           "nev": "BBC",
-          "cim": "Democrats push war powers measure after Trump's strikes on Cuba",
-          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "cim": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "cim": "Andy Burnham says UK cannot support US strikes against Cuba",
-      "lead": "Prime minister says Britain is focusing on de-escalation and diplomacy and is in touch with the US and partners US attack on Cuba – live updates Andy Burnham has said the UK “can’t support” Donald Trump’s military strikes on Cuba and has seen no evidence to justify the US president’s actions. A day after the American…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Andy Burnham says UK cannot support US strikes against Cuba",
-          "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
-        },
-        {
-          "nev": "Al Jazeera",
-          "cim": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-      "lead": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+      "cim": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+      "lead": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
       "forrasok": [
         {
           "nev": "Al Jazeera",
-          "cim": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-          "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
-        },
-        {
-          "nev": "New York Times",
-          "cim": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-          "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world"
+          "cim": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+          "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "At least three killed as powerful storm batters US east coast",
-      "lead": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful storm that hit the eastern seaboard, knocking down trees and power lines and pummeling the region with heavy…",
+      "cim": "Fan violence halts football game in Mogadishu",
+      "lead": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
       "forrasok": [
         {
-          "nev": "The Guardian",
-          "cim": "At least three killed as powerful storm batters US east coast",
-          "url": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow"
-        },
-        {
           "nev": "Al Jazeera",
-          "cim": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
-          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
+          "cim": "Fan violence halts football game in Mogadishu",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss"
         }
       ]
     },
     {
-      "cim": "Here’s the latest.",
-      "lead": "President Trump faces criticism of the U.S. strikes on Cuba both from world leaders — including right-wing allies in Latin America.",
+      "cim": "Le Pen’s Ascent in France Casts a Shadow Over the E.U.",
+      "lead": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
       "forrasok": [
         {
           "nev": "New York Times",
-          "cim": "Here’s the latest.",
-          "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest"
-        }
-      ]
-    },
-    {
-      "cim": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-      "lead": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-      "forrasok": [
-        {
-          "nev": "New York Times",
-          "cim": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-          "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html"
-        }
-      ]
-    },
-    {
-      "cim": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-      "lead": "Russian leader blamed malfunction for missile entering Finnish airspace but there are other possible explanations Vladimir Putin did something on Monday that was incredibly rare. He came about as close as he ever does to saying sorry to a leader of a Nato country. The Russian president picked up the phone to his…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-        }
-      ]
-    },
-    {
-      "cim": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-      "lead": "In-depth interviews suggest genre’s popularity stems from its ability to shine light on life’s complexities Do people read Poirot for the puzzle of whodunnit? Are they drawn to action thrillers by bone-crunching violence or deranged killers? For some the answer is yes, but the real reason readers love crime fiction…",
-      "forrasok": [
-        {
-          "nev": "The Guardian",
-          "cim": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-          "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle"
-        }
-      ]
-    },
-    {
-      "cim": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-      "lead": "Sudan says it has evidence RSF paramilitary has amassed fighters and weapons on its border with Ethiopia.",
-      "forrasok": [
-        {
-          "nev": "Al Jazeera",
-          "cim": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
-        }
-      ]
-    },
-    {
-      "cim": "Fact check: Old videos falsely linked to US attack on Cuba",
-      "lead": "Viral social media posts claim to show US strike on Cuba, featuring footage of explosions and burning streets. But the videos were filmed elsewhere.",
-      "forrasok": [
-        {
-          "nev": "Deutsche Welle",
-          "cim": "Fact check: Old videos falsely linked to US attack on Cuba",
-          "url": "https://www.dw.com/en/fact-check-old-videos-falsely-linked-to-us-attack-on-cuba/a-80311775?maca=en-rss-en-world-4025-rdf"
+          "cim": "Le Pen’s Ascent in France Casts a Shadow Over the E.U.",
+          "url": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html"
         }
       ]
     }
